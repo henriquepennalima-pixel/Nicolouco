@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +9,9 @@
     /* =====================
        RESET & BOX SIZING
     ===================== */
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -23,12 +26,14 @@
       font-style: italic;
       font-weight: 600;
     }
+
     @font-face {
       font-family: 'Caldstone';
       src: url('Fontes/Caldstone-SemiBold.otf') format('opentype');
       font-style: normal;
       font-weight: 600;
     }
+
     @font-face {
       font-family: 'Poppins';
       src: url('Fontes/Poppins-Regular.ttf') format('truetype');
@@ -40,49 +45,120 @@
        ANIMAÇÕES — DESIGN SYSTEM
     ===================== */
     @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-    @keyframes slideUp {
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeScale {
-      from { opacity: 0; transform: translateY(20px) scale(0.93); }
-      to   { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    @keyframes fadeRight {
-      from { opacity: 0; transform: translateX(30px); }
-      to   { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50%       { opacity: 0.5; transform: scale(0.85); }
-    }
-    @keyframes marquee {
-      from { transform: translateX(0); }
-      to   { transform: translateX(-50%); }
+      to {
+        opacity: 1;
+      }
     }
 
-    .animate-fade-in  { animation: fadeIn  0.8s ease-out forwards; opacity: 0; }
-    .animate-slide-up { animation: slideUp 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
-    .animate-delay-100 { animation-delay: 0.1s; }
-    .animate-delay-200 { animation-delay: 0.2s; }
-    .animate-delay-300 { animation-delay: 0.3s; }
-    .animate-delay-400 { animation-delay: 0.4s; }
-    .animate-delay-500 { animation-delay: 0.5s; }
-    .animate-delay-600 { animation-delay: 0.6s; }
-    .animate-delay-700 { animation-delay: 0.7s; }
-    .animate-delay-800 { animation-delay: 0.8s; }
+    @keyframes slideUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeScale {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.93);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes fadeRight {
+      from {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(0.85);
+      }
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .animate-slide-up {
+      animation: slideUp 0.8s ease-out forwards;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .animate-delay-100 {
+      animation-delay: 0.1s;
+    }
+
+    .animate-delay-200 {
+      animation-delay: 0.2s;
+    }
+
+    .animate-delay-300 {
+      animation-delay: 0.3s;
+    }
+
+    .animate-delay-400 {
+      animation-delay: 0.4s;
+    }
+
+    .animate-delay-500 {
+      animation-delay: 0.5s;
+    }
+
+    .animate-delay-600 {
+      animation-delay: 0.6s;
+    }
+
+    .animate-delay-700 {
+      animation-delay: 0.7s;
+    }
+
+    .animate-delay-800 {
+      animation-delay: 0.8s;
+    }
 
     /* =====================
        BASE / PÁGINA
     ===================== */
-    html, body {
+    html,
+    body {
       min-height: 100vh;
       font-family: 'Poppins', sans-serif;
     }
 
     body {
-      background-color: #4D2C1A;
+      background-color: #ffffff;
       display: flex;
       flex-direction: column;
     }
@@ -270,10 +346,21 @@
       flex-shrink: 0;
     }
 
-    .avatar:first-child { margin-left: 0; }
-    .avatar-1 { background-color: #3CA594; }
-    .avatar-2 { background-color: #FF751F; }
-    .avatar-3 { background-color: #4D2C1A; }
+    .avatar:first-child {
+      margin-left: 0;
+    }
+
+    .avatar-1 {
+      background-color: #3CA594;
+    }
+
+    .avatar-2 {
+      background-color: #FF751F;
+    }
+
+    .avatar-3 {
+      background-color: #4D2C1A;
+    }
 
     .social-proof-text {
       font-family: 'Poppins', sans-serif;
@@ -340,7 +427,7 @@
       border: 3px solid #FFF2E2;
       background-color: #4D2C1A;
       overflow: hidden;
-      box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
       animation: fadeRight 0.7s ease-out both;
       animation-delay: 0.4s;
     }
@@ -500,15 +587,12 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- ==================== HEADER ==================== -->
   <header class="site-header animate-fade-in">
-    <img
-      class="header-logo"
-      src="Logo Definitiva.png"
-      alt="Nico — Preguiça Viajante"
-    />
+    <img class="header-logo" src="Logo Definitiva.png" alt="Nico — Preguiça Viajante" />
   </header>
 
   <!-- ==================== HERO ==================== -->
@@ -541,8 +625,11 @@
           <!-- Botões -->
           <div class="buttons animate-slide-up animate-delay-500">
             <a href="#" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.6 5.98L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.48-8.52ZM12 22c-1.85 0-3.66-.5-5.24-1.44l-.37-.22-3.87 1.02 1.03-3.77-.24-.38A9.95 9.95 0 0 1 2 12C2 6.48 6.48 2 12 2c2.67 0 5.18 1.04 7.07 2.93A9.95 9.95 0 0 1 22 12c0 5.52-4.48 10-10 10Zm5.46-7.37c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51H6.9c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.48.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" fill="currentColor"/>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+                <path
+                  d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.6 5.98L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.48-8.52ZM12 22c-1.85 0-3.66-.5-5.24-1.44l-.37-.22-3.87 1.02 1.03-3.77-.24-.38A9.95 9.95 0 0 1 2 12C2 6.48 6.48 2 12 2c2.67 0 5.18 1.04 7.07 2.93A9.95 9.95 0 0 1 22 12c0 5.52-4.48 10-10 10Zm5.46-7.37c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51H6.9c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.48.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"
+                  fill="currentColor" />
               </svg>
               Falar com o Nico
             </a>
@@ -611,1947 +698,2284 @@
     </div>
   </div>
 
-<!-- ==================== JOURNEY SECTION ==================== -->
-<style>
-  /* ── OUTER SECTION: fundo marrom, scroll "pausa" ── */
-  .jn-section {
-    background: #4D2C1A;
-    height: 500vh;
-    position: relative;
-  }
-
-  .jn-sticky {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px 48px;
-    box-sizing: border-box;
-  }
-
-  /* ── BALÃO ARREDONDADO (igual ao card da hero) ── */
-  .jn-card-outer {
-    position: relative;
-    width: 100%;
-    max-width: 1280px;
-    height: calc(100vh - 48px);
-    border-radius: 24px;
-    overflow: hidden;
-    background: #3d2315;
-    box-shadow: 0 24px 80px rgba(0,0,0,0.45);
-  }
-
-  /* ── VÍDEO DE FUNDO (dentro do balão) ── */
-  .jn-bg-video {
-    position: absolute;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    object-fit: cover;
-    z-index: 0;
-    pointer-events: none;
-  }
-
-  .jn-bg-overlay {
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(200, 175, 148, 0.82);
-    z-index: 1;
-    pointer-events: none;
-  }
-
-  /* ── CONTEÚDO DENTRO DO BALÃO ── */
-  .jn-inner {
-    position: relative;
-    z-index: 2;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    padding: 44px 64px 32px;
-    box-sizing: border-box;
-  }
-
-  /* ── CABEÇALHO ── */
-  .jn-header {
-    text-align: center;
-    margin-bottom: 32px;
-    flex-shrink: 0;
-  }
-
-  .jn-pill {
-    display: inline-flex;
-    align-items: center;
-    background: #FF751F;
-    color: #FFF2E2;
-    font-family: 'Caldstone', serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 50px;
-    margin-bottom: 12px;
-  }
-
-  .jn-title {
-    font-family: 'Caldstone', serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: 38px;
-    line-height: 1.15;
-    color: #4D2C1A;
-  }
-
-  .jn-title .jn-accent { color: #FF751F; }
-
-  /* ── WRAPPER DOS GRUPOS ── */
-  .jn-groups-wrapper {
-    position: relative;
-    flex: 1;
-    min-height: 0;
-  }
-
-  /* ── CADA GRUPO (fade in/out) ── */
-  .jn-group {
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 28px;
-    opacity: 0;
-    transition: opacity 0.65s ease;
-    pointer-events: none;
-  }
-
-  .jn-group.jn-group-active {
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  /* ── LINHA DE STEP ── */
-  .jn-step {
-    display: grid;
-    grid-template-columns: 1fr 80px 1fr;
-    align-items: center;
-    width: 100%;
-  }
-
-  .jn-side { display: flex; align-items: center; }
-  .jn-side.jn-left  { justify-content: flex-end;   padding-right: 20px; }
-  .jn-side.jn-right { justify-content: flex-start;  padding-left: 20px; }
-
-  .jn-center {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  /* ── NÓ (emoji) ── */
-  .jn-node {
-    width: 64px; height: 64px;
-    border-radius: 50%;
-    background: #FF751F;
-    border: 3px solid rgba(255,242,226,0.85);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 26px;
-    flex-shrink: 0;
-    box-shadow: 0 4px 20px rgba(255,117,31,0.4);
-  }
-
-  /* ── CARD DE INFORMAÇÃO ── */
-  .jn-card {
-    background: rgba(255,255,255,0.88);
-    border-radius: 16px;
-    border: 1.5px solid #F5DFC4;
-    padding: 22px 26px;
-    width: 100%;
-    max-width: 440px;
-    backdrop-filter: blur(6px);
-  }
-
-  .jn-card-head {
-    display: flex; align-items: center;
-    gap: 10px; margin-bottom: 10px;
-  }
-
-  .jn-card-icon {
-    width: 38px; height: 38px; min-width: 38px;
-    background: #FFF2E2;
-    border-radius: 10px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 19px;
-  }
-
-  .jn-card-label {
-    font-family: 'Caldstone', serif;
-    font-weight: 600; font-size: 11px;
-    color: #FF751F;
-    text-transform: uppercase; letter-spacing: 0.08em;
-  }
-
-  .jn-card-title {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700; font-size: 16px;
-    color: #4D2C1A;
-    margin-bottom: 10px; line-height: 1.35;
-  }
-
-  .jn-items {
-    list-style: none; padding: 0;
-    display: flex; flex-direction: column; gap: 8px;
-  }
-
-  .jn-items li {
-    display: flex; align-items: center; gap: 9px;
-    font-family: 'Poppins', sans-serif;
-    font-size: 13px; color: rgba(77,44,26,0.75); line-height: 1.4;
-  }
-
-  .jn-dot {
-    width: 6px; height: 6px; min-width: 6px;
-    border-radius: 50%; background: #3CA594; flex-shrink: 0;
-  }
-
-  /* ── INDICADOR DE PROGRESSO ── */
-  .jn-progress {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-shrink: 0;
-    margin-top: 20px;
-  }
-
-  .jn-progress-dot {
-    width: 8px; height: 8px;
-    border-radius: 50%;
-    background: rgba(77,44,26,0.22);
-    transition: background 0.4s ease, transform 0.3s ease;
-  }
-
-  .jn-progress-dot.active {
-    background: #FF751F;
-    transform: scale(1.35);
-  }
-
-  /* ── VISIBILIDADE DESKTOP/MOBILE ── */
-  .jn-mobile-only { display: none; }
-  .jn-desktop-only { display: contents; }
-
-  @media (max-width: 768px) {
-    .jn-mobile-only { display: flex !important; }
-    .jn-desktop-only { display: none !important; }
-  }
-
-  /* ── DESKTOP TIMELINE LAYOUT ── */
-  @media (min-width: 769px) {
-    .jn-groups-wrapper { display: none; }
-    .jn-progress       { display: none; }
-    .jn-header         { display: none; }
-
-    .jn-inner {
-      padding: 28px 40px 20px;
-      justify-content: flex-start;
-      overflow: hidden;
+  <!-- ==================== JOURNEY SECTION ==================== -->
+  <style>
+    /* ── OUTER SECTION: fundo marrom, scroll "pausa" ── */
+    .jn-section {
+      background: #4D2C1A;
+      height: 500vh;
+      position: relative;
     }
 
-    /* Timeline container */
-    .jn-desktop-timeline {
+    .jn-sticky {
+      position: sticky;
+      top: 0;
+      height: 100vh;
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 48px;
+      box-sizing: border-box;
+    }
+
+    /* ── BALÃO ARREDONDADO (igual ao card da hero) ── */
+    .jn-card-outer {
+      position: relative;
+      width: 100%;
+      max-width: 1280px;
+      height: calc(100vh - 48px);
+      border-radius: 24px;
+      overflow: hidden;
+      background: #3d2315;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+    }
+
+    /* ── VÍDEO DE FUNDO (dentro do balão) ── */
+    .jn-bg-video {
+      position: absolute;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      pointer-events: none;
     }
 
-    .jn-tl-header {
-      text-align: center;
-      flex-shrink: 0;
-      margin-bottom: 12px;
+    .jn-bg-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(200, 175, 148, 0.82);
+      z-index: 1;
+      pointer-events: none;
     }
-    .jn-tl-header .jn-pill { margin-bottom: 8px; }
-    .jn-tl-header .jn-title { font-size: 32px; }
 
-    /* Track: area with line + items */
-    .jn-tl-track {
+    /* ── CONTEÚDO DENTRO DO BALÃO ── */
+    .jn-inner {
       position: relative;
-      flex: 1;
+      z-index: 2;
+      height: 100%;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      padding: 44px 64px 32px;
+      box-sizing: border-box;
+    }
+
+    /* ── CABEÇALHO ── */
+    .jn-header {
+      text-align: center;
+      margin-bottom: 32px;
+      flex-shrink: 0;
+    }
+
+    .jn-pill {
+      display: inline-flex;
+      align-items: center;
+      background: #FF751F;
+      color: #FFF2E2;
+      font-family: 'Caldstone', serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+
+    .jn-title {
+      font-family: 'Caldstone', serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 38px;
+      line-height: 1.15;
+      color: #4D2C1A;
+    }
+
+    .jn-title .jn-accent {
+      color: #FF751F;
+    }
+
+    /* ── WRAPPER DOS GRUPOS ── */
+    .jn-groups-wrapper {
+      position: relative;
+      flex: 1;
       min-height: 0;
     }
 
-    /* Vertical connecting line */
-    .jn-tl-line-wrap {
-      position: absolute;
-      left: 50%;
-      top: 22px;
-      bottom: 22px;
-      width: 2px;
-      transform: translateX(-50%);
-      overflow: hidden;
-      z-index: 0;
-    }
-    .jn-tl-line {
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(to bottom, #FF751F, rgba(255,117,31,0.25));
-      transform-origin: top;
-      transform: scaleY(0);
-      transition: transform 0.5s ease;
-    }
-
-    /* Each item: 3-col grid */
-    .jn-tl-item {
-      display: grid;
-      grid-template-columns: 1fr 52px 1fr;
-      align-items: center;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Node (emoji circle) */
-    .jn-tl-node {
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: #FF751F;
-      border: 2.5px solid rgba(255,242,226,0.9);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 20px;
-      box-shadow: 0 3px 14px rgba(255,117,31,0.4);
-      justify-self: center;
-      opacity: 0;
-      transform: scale(0.5);
-      transition: opacity 0.4s ease, transform 0.4s ease;
-    }
-
-    /* Card wrap: right side */
-    .jn-tl-right .jn-tl-node       { grid-column: 2; }
-    .jn-tl-right .jn-tl-card-wrap  { grid-column: 3; padding-left: 14px; }
-    .jn-tl-right .jn-tl-spacer     { grid-column: 1; }
-
-    /* Card wrap: left side */
-    .jn-tl-left .jn-tl-node        { grid-column: 2; }
-    .jn-tl-left .jn-tl-card-wrap   { grid-column: 1; padding-right: 14px; }
-    .jn-tl-left .jn-tl-spacer      { grid-column: 3; }
-
-    /* Compact card */
-    .jn-tl-card {
-      background: rgba(255,255,255,0.90);
-      border-radius: 14px;
-      border: 1.5px solid #F5DFC4;
-      padding: 10px 14px;
-      backdrop-filter: blur(6px);
-      opacity: 0;
-      transition: opacity 0.45s ease 0.1s, transform 0.45s ease 0.1s;
-    }
-    .jn-tl-right .jn-tl-card { transform: translateX(14px); }
-    .jn-tl-left  .jn-tl-card { transform: translateX(-14px); }
-
-    /* Visible state */
-    .jn-tl-item.jn-visible .jn-tl-node { opacity: 1; transform: scale(1); }
-    .jn-tl-item.jn-visible .jn-tl-card { opacity: 1; transform: translateX(0); }
-
-    /* Card inner typography */
-    .jn-tl-card .jn-card-head  { display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
-    .jn-tl-card .jn-card-icon  { width: 26px; height: 26px; min-width: 26px; font-size: 13px; border-radius: 7px; background: #FFF2E2; display:flex; align-items:center; justify-content:center; }
-    .jn-tl-card .jn-card-label { font-size: 9px; letter-spacing: 0.08em; color: #FF751F; font-family: 'Caldstone', serif; font-weight: 600; text-transform: uppercase; }
-    .jn-tl-card .jn-card-title { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 12px; color: #4D2C1A; margin-bottom: 5px; line-height: 1.3; }
-    .jn-tl-card .jn-items      { gap: 3px; }
-    .jn-tl-card .jn-items li   { font-size: 10px; gap: 6px; color: rgba(77,44,26,0.7); }
-    .jn-tl-card .jn-dot        { width: 5px; height: 5px; min-width: 5px; }
-  }
-
-  /* ── MOBILE ── */
-  @media (max-width: 768px) {
-    .jn-desktop-timeline { display: none; }
-    .jn-section   { height: 600vh; }
-    .jn-sticky    { position: sticky; top: 0; height: 100vh; padding: 16px 16px; }
-    .jn-card-outer { height: calc(100vh - 32px); border-radius: 20px; }
-    .jn-inner     { padding: 24px 18px 20px; }
-    .jn-title     { font-size: 24px; }
-    .jn-groups-wrapper { position: relative; flex: 1; min-height: 0; }
+    /* ── CADA GRUPO (fade in/out) ── */
     .jn-group {
       position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      gap: 16px;
-      opacity: 0; pointer-events: none;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      opacity: 0;
       transition: opacity 0.65s ease;
+      pointer-events: none;
     }
+
     .jn-group.jn-group-active {
-      opacity: 1; pointer-events: auto;
+      opacity: 1;
+      pointer-events: auto;
     }
-    /* No mobile cada grupo tem apenas 1 step com 1 card centralizado */
+
+    /* ── LINHA DE STEP ── */
     .jn-step {
-      display: flex; flex-direction: column;
-      align-items: center; gap: 12px;
+      display: grid;
+      grid-template-columns: 1fr 80px 1fr;
+      align-items: center;
       width: 100%;
     }
-    .jn-center { order: -1; }
+
     .jn-side {
-      width: 100%; padding: 0 !important;
-      justify-content: center !important;
+      display: flex;
+      align-items: center;
     }
-    .jn-side.jn-empty { display: none; }
-    .jn-card { max-width: 100%; }
-    .jn-progress { display: flex; }
-  }
 
-</style>
+    .jn-side.jn-left {
+      justify-content: flex-end;
+      padding-right: 20px;
+    }
 
-<section class="jn-section">
-  <div class="jn-sticky">
-    <div class="jn-card-outer">
+    .jn-side.jn-right {
+      justify-content: flex-start;
+      padding-left: 20px;
+    }
 
-      <!-- Vídeo dentro do balão -->
-      <video class="jn-bg-video" muted playsinline preload="auto">
-        <source src="Vídeo transição - Trim.mp4" type="video/mp4">
-      </video>
-      <div class="jn-bg-overlay"></div>
+    .jn-center {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-      <div class="jn-inner">
+    /* ── NÓ (emoji) ── */
+    .jn-node {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #FF751F;
+      border: 3px solid rgba(255, 242, 226, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 20px rgba(255, 117, 31, 0.4);
+    }
 
-        <!-- ══ MOBILE: header + grupos ══ -->
-        <div class="jn-header">
-          <div class="jn-pill">Do começo ao fim da viagem</div>
-          <h2 class="jn-title">O Nico te acompanha em <span class="jn-accent">tudo</span></h2>
-        </div>
+    /* ── CARD DE INFORMAÇÃO ── */
+    .jn-card {
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 16px;
+      border: 1.5px solid #F5DFC4;
+      padding: 22px 26px;
+      width: 100%;
+      max-width: 440px;
+      backdrop-filter: blur(6px);
+    }
 
-        <!-- Grupos de etapas -->
-        <div class="jn-groups-wrapper">
+    .jn-card-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
 
-          <!-- Grupo 0 (desktop: Antes de viajar + No aeroporto) -->
-          <!-- Grupo 0 mobile: Antes de viajar -->
-          <div class="jn-group jn-group-active" data-group="0" data-mobile-group="0">
-            <div class="jn-step">
-              <div class="jn-side jn-left">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">🧳</div>
-                    <span class="jn-card-label">Antes de viajar</span>
-                  </div>
-                  <h3 class="jn-card-title">Preparação da viagem</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lista de bagagem personalizada</li>
-                    <li><span class="jn-dot"></span>Dicas do clima no destino</li>
-                    <li><span class="jn-dot"></span>O que não pode esquecer</li>
-                    <li><span class="jn-dot"></span>Documentos necessários</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="jn-center"><div class="jn-node">🧳</div></div>
-              <div class="jn-side jn-right jn-empty"></div>
-            </div>
-            <!-- segundo step: só aparece no desktop -->
-            <div class="jn-step jn-desktop-only">
-              <div class="jn-side jn-left jn-empty"></div>
-              <div class="jn-center"><div class="jn-node">✈️</div></div>
-              <div class="jn-side jn-right">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">✈️</div>
-                    <span class="jn-card-label">No aeroporto</span>
-                  </div>
-                  <h3 class="jn-card-title">Embarque sem estresse</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lembrete de check-in online</li>
-                    <li><span class="jn-dot"></span>Horários e portões do voo</li>
-                    <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
-                    <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+    .jn-card-icon {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
+      background: #FFF2E2;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+    }
 
-          <!-- Grupo 1 mobile: No aeroporto (só aparece no mobile) -->
-          <div class="jn-group jn-mobile-only" data-group="1" data-mobile-group="1">
-            <div class="jn-step">
-              <div class="jn-side jn-left jn-empty"></div>
-              <div class="jn-center"><div class="jn-node">✈️</div></div>
-              <div class="jn-side jn-right">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">✈️</div>
-                    <span class="jn-card-label">No aeroporto</span>
-                  </div>
-                  <h3 class="jn-card-title">Embarque sem estresse</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lembrete de check-in online</li>
-                    <li><span class="jn-dot"></span>Horários e portões do voo</li>
-                    <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
-                    <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+    .jn-card-label {
+      font-family: 'Caldstone', serif;
+      font-weight: 600;
+      font-size: 11px;
+      color: #FF751F;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
 
-          <!-- Grupo 1 desktop / Grupo 2 mobile: Chegou no destino + Explorando -->
-          <div class="jn-group" data-group="1" data-mobile-group="2">
-            <div class="jn-step">
-              <div class="jn-side jn-left">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">🛬</div>
-                    <span class="jn-card-label">Chegou no destino</span>
-                  </div>
-                  <h3 class="jn-card-title">Bem-vindo à cidade</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Como chegar ao imóvel</li>
-                    <li><span class="jn-dot"></span>Transporte do aeroporto</li>
-                    <li><span class="jn-dot"></span>Primeiras dicas da região</li>
-                    <li><span class="jn-dot"></span>Onde comer no primeiro dia</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="jn-center"><div class="jn-node">🛬</div></div>
-              <div class="jn-side jn-right jn-empty"></div>
-            </div>
-            <div class="jn-step jn-desktop-only">
-              <div class="jn-side jn-left jn-empty"></div>
-              <div class="jn-center"><div class="jn-node">📍</div></div>
-              <div class="jn-side jn-right">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">📍</div>
-                    <span class="jn-card-label">Explorando</span>
-                  </div>
-                  <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
-                    <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
-                    <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
-                    <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+    .jn-card-title {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: #4D2C1A;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
 
-          <!-- Grupo 3 mobile: Explorando (só aparece no mobile) -->
-          <div class="jn-group jn-mobile-only" data-group="2" data-mobile-group="3">
-            <div class="jn-step">
-              <div class="jn-side jn-left jn-empty"></div>
-              <div class="jn-center"><div class="jn-node">📍</div></div>
-              <div class="jn-side jn-right">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">📍</div>
-                    <span class="jn-card-label">Explorando</span>
-                  </div>
-                  <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
-                    <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
-                    <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
-                    <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+    .jn-items {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
 
-          <!-- Grupo 2 desktop / Grupo 4 mobile: Voltando pra casa -->
-          <div class="jn-group" data-group="2" data-mobile-group="4">
-            <div class="jn-step">
-              <div class="jn-side jn-left">
-                <div class="jn-card">
-                  <div class="jn-card-head">
-                    <div class="jn-card-icon">🏠</div>
-                    <span class="jn-card-label">Voltando pra casa</span>
-                  </div>
-                  <h3 class="jn-card-title">Fim de viagem perfeito</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lembrete de checkout do imóvel</li>
-                    <li><span class="jn-dot"></span>Transporte de volta ao aeroporto</li>
-                    <li><span class="jn-dot"></span>Próximo destino sugerido</li>
-                    <li><span class="jn-dot"></span>Avaliação do anfitrião</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="jn-center"><div class="jn-node">🏠</div></div>
-              <div class="jn-side jn-right jn-empty"></div>
-            </div>
-          </div>
+    .jn-items li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      color: rgba(77, 44, 26, 0.75);
+      line-height: 1.4;
+    }
 
-        </div><!-- /groups-wrapper -->
+    .jn-dot {
+      width: 6px;
+      height: 6px;
+      min-width: 6px;
+      border-radius: 50%;
+      background: #3CA594;
+      flex-shrink: 0;
+    }
 
-        <!-- Indicador de progresso -->
-        <div class="jn-progress">
-          <div class="jn-progress-dot active"></div>
-          <div class="jn-progress-dot"></div>
-          <div class="jn-progress-dot"></div>
-          <div class="jn-progress-dot"></div>
-          <div class="jn-progress-dot"></div>
-        </div>
+    /* ── INDICADOR DE PROGRESSO ── */
+    .jn-progress {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-shrink: 0;
+      margin-top: 20px;
+    }
 
-        <!-- ══ DESKTOP ONLY: timeline zigzag ══ -->
-        <div class="jn-desktop-timeline">
+    .jn-progress-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(77, 44, 26, 0.22);
+      transition: background 0.4s ease, transform 0.3s ease;
+    }
 
-          <!-- Header centrado -->
-          <div class="jn-tl-header">
+    .jn-progress-dot.active {
+      background: #FF751F;
+      transform: scale(1.35);
+    }
+
+    /* ── VISIBILIDADE DESKTOP/MOBILE ── */
+    .jn-mobile-only {
+      display: none;
+    }
+
+    .jn-desktop-only {
+      display: contents;
+    }
+
+    @media (max-width: 768px) {
+      .jn-mobile-only {
+        display: flex !important;
+      }
+
+      .jn-desktop-only {
+        display: none !important;
+      }
+    }
+
+    /* ── DESKTOP TIMELINE LAYOUT ── */
+    @media (min-width: 769px) {
+      .jn-groups-wrapper {
+        display: none;
+      }
+
+      .jn-progress {
+        display: none;
+      }
+
+      .jn-header {
+        display: none;
+      }
+
+      .jn-inner {
+        padding: 28px 40px 20px;
+        justify-content: flex-start;
+        overflow: hidden;
+      }
+
+      /* Timeline container */
+      .jn-desktop-timeline {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+      }
+
+      .jn-tl-header {
+        text-align: center;
+        flex-shrink: 0;
+        margin-bottom: 12px;
+      }
+
+      .jn-tl-header .jn-pill {
+        margin-bottom: 8px;
+      }
+
+      .jn-tl-header .jn-title {
+        font-size: 32px;
+      }
+
+      /* Track: area with line + items */
+      .jn-tl-track {
+        position: relative;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 0;
+      }
+
+      /* Vertical connecting line */
+      .jn-tl-line-wrap {
+        position: absolute;
+        left: 50%;
+        top: 22px;
+        bottom: 22px;
+        width: 2px;
+        transform: translateX(-50%);
+        overflow: hidden;
+        z-index: 0;
+      }
+
+      .jn-tl-line {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, #FF751F, rgba(255, 117, 31, 0.25));
+        transform-origin: top;
+        transform: scaleY(0);
+        transition: transform 0.5s ease;
+      }
+
+      /* Each item: 3-col grid */
+      .jn-tl-item {
+        display: grid;
+        grid-template-columns: 1fr 52px 1fr;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Node (emoji circle) */
+      .jn-tl-node {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #FF751F;
+        border: 2.5px solid rgba(255, 242, 226, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        box-shadow: 0 3px 14px rgba(255, 117, 31, 0.4);
+        justify-self: center;
+        opacity: 0;
+        transform: scale(0.5);
+        transition: opacity 0.4s ease, transform 0.4s ease;
+      }
+
+      /* Card wrap: right side */
+      .jn-tl-right .jn-tl-node {
+        grid-column: 2;
+      }
+
+      .jn-tl-right .jn-tl-card-wrap {
+        grid-column: 3;
+        padding-left: 14px;
+      }
+
+      .jn-tl-right .jn-tl-spacer {
+        grid-column: 1;
+      }
+
+      /* Card wrap: left side */
+      .jn-tl-left .jn-tl-node {
+        grid-column: 2;
+      }
+
+      .jn-tl-left .jn-tl-card-wrap {
+        grid-column: 1;
+        padding-right: 14px;
+      }
+
+      .jn-tl-left .jn-tl-spacer {
+        grid-column: 3;
+      }
+
+      /* Compact card */
+      .jn-tl-card {
+        background: rgba(255, 255, 255, 0.90);
+        border-radius: 14px;
+        border: 1.5px solid #F5DFC4;
+        padding: 10px 14px;
+        backdrop-filter: blur(6px);
+        opacity: 0;
+        transition: opacity 0.45s ease 0.1s, transform 0.45s ease 0.1s;
+      }
+
+      .jn-tl-right .jn-tl-card {
+        transform: translateX(14px);
+      }
+
+      .jn-tl-left .jn-tl-card {
+        transform: translateX(-14px);
+      }
+
+      /* Visible state */
+      .jn-tl-item.jn-visible .jn-tl-node {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      .jn-tl-item.jn-visible .jn-tl-card {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      /* Card inner typography */
+      .jn-tl-card .jn-card-head {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin-bottom: 4px;
+      }
+
+      .jn-tl-card .jn-card-icon {
+        width: 26px;
+        height: 26px;
+        min-width: 26px;
+        font-size: 13px;
+        border-radius: 7px;
+        background: #FFF2E2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .jn-tl-card .jn-card-label {
+        font-size: 9px;
+        letter-spacing: 0.08em;
+        color: #FF751F;
+        font-family: 'Caldstone', serif;
+        font-weight: 600;
+        text-transform: uppercase;
+      }
+
+      .jn-tl-card .jn-card-title {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        color: #4D2C1A;
+        margin-bottom: 5px;
+        line-height: 1.3;
+      }
+
+      .jn-tl-card .jn-items {
+        gap: 3px;
+      }
+
+      .jn-tl-card .jn-items li {
+        font-size: 10px;
+        gap: 6px;
+        color: rgba(77, 44, 26, 0.7);
+      }
+
+      .jn-tl-card .jn-dot {
+        width: 5px;
+        height: 5px;
+        min-width: 5px;
+      }
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .jn-desktop-timeline {
+        display: none;
+      }
+
+      .jn-section {
+        height: 600vh;
+      }
+
+      .jn-sticky {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        padding: 16px 16px;
+      }
+
+      .jn-card-outer {
+        height: calc(100vh - 32px);
+        border-radius: 20px;
+      }
+
+      .jn-inner {
+        padding: 24px 18px 20px;
+      }
+
+      .jn-title {
+        font-size: 24px;
+      }
+
+      .jn-groups-wrapper {
+        position: relative;
+        flex: 1;
+        min-height: 0;
+      }
+
+      .jn-group {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.65s ease;
+      }
+
+      .jn-group.jn-group-active {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      /* No mobile cada grupo tem apenas 1 step com 1 card centralizado */
+      .jn-step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+      }
+
+      .jn-center {
+        order: -1;
+      }
+
+      .jn-side {
+        width: 100%;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+
+      .jn-side.jn-empty {
+        display: none;
+      }
+
+      .jn-card {
+        max-width: 100%;
+      }
+
+      .jn-progress {
+        display: flex;
+      }
+    }
+  </style>
+
+  <section class="jn-section">
+    <div class="jn-sticky">
+      <div class="jn-card-outer">
+
+        <!-- Vídeo dentro do balão -->
+        <video class="jn-bg-video" muted playsinline preload="auto">
+          <source src="Vídeo transição - Trim.mp4" type="video/mp4">
+        </video>
+        <div class="jn-bg-overlay"></div>
+
+        <div class="jn-inner">
+
+          <!-- ══ MOBILE: header + grupos ══ -->
+          <div class="jn-header">
             <div class="jn-pill">Do começo ao fim da viagem</div>
             <h2 class="jn-title">O Nico te acompanha em <span class="jn-accent">tudo</span></h2>
           </div>
 
-          <!-- Track -->
-          <div class="jn-tl-track">
-            <!-- Linha vertical -->
-            <div class="jn-tl-line-wrap"><div class="jn-tl-line"></div></div>
+          <!-- Grupos de etapas -->
+          <div class="jn-groups-wrapper">
 
-            <!-- Item 1 — direita -->
-            <div class="jn-tl-item jn-tl-right" data-tl="0">
-              <div class="jn-tl-spacer"></div>
-              <div class="jn-tl-node">🧳</div>
-              <div class="jn-tl-card-wrap">
-                <div class="jn-tl-card">
-                  <div class="jn-card-head"><div class="jn-card-icon">🧳</div><span class="jn-card-label">Antes de viajar</span></div>
-                  <h3 class="jn-card-title">Preparação da viagem</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lista de bagagem personalizada</li>
-                    <li><span class="jn-dot"></span>Dicas do clima no destino</li>
-                    <li><span class="jn-dot"></span>O que não pode esquecer</li>
-                    <li><span class="jn-dot"></span>Documentos necessários</li>
-                  </ul>
+            <!-- Grupo 0 (desktop: Antes de viajar + No aeroporto) -->
+            <!-- Grupo 0 mobile: Antes de viajar -->
+            <div class="jn-group jn-group-active" data-group="0" data-mobile-group="0">
+              <div class="jn-step">
+                <div class="jn-side jn-left">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🧳</div>
+                      <span class="jn-card-label">Antes de viajar</span>
+                    </div>
+                    <h3 class="jn-card-title">Preparação da viagem</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lista de bagagem personalizada</li>
+                      <li><span class="jn-dot"></span>Dicas do clima no destino</li>
+                      <li><span class="jn-dot"></span>O que não pode esquecer</li>
+                      <li><span class="jn-dot"></span>Documentos necessários</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="jn-center">
+                  <div class="jn-node">🧳</div>
+                </div>
+                <div class="jn-side jn-right jn-empty"></div>
+              </div>
+              <!-- segundo step: só aparece no desktop -->
+              <div class="jn-step jn-desktop-only">
+                <div class="jn-side jn-left jn-empty"></div>
+                <div class="jn-center">
+                  <div class="jn-node">✈️</div>
+                </div>
+                <div class="jn-side jn-right">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">✈️</div>
+                      <span class="jn-card-label">No aeroporto</span>
+                    </div>
+                    <h3 class="jn-card-title">Embarque sem estresse</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lembrete de check-in online</li>
+                      <li><span class="jn-dot"></span>Horários e portões do voo</li>
+                      <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
+                      <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <!-- Item 2 — esquerda -->
-            <div class="jn-tl-item jn-tl-left" data-tl="1">
-              <div class="jn-tl-card-wrap">
-                <div class="jn-tl-card">
-                  <div class="jn-card-head"><div class="jn-card-icon">✈️</div><span class="jn-card-label">No aeroporto</span></div>
-                  <h3 class="jn-card-title">Embarque sem estresse</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lembrete de check-in online</li>
-                    <li><span class="jn-dot"></span>Horários e portões do voo</li>
-                    <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
-                    <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
-                  </ul>
+            <!-- Grupo 1 mobile: No aeroporto (só aparece no mobile) -->
+            <div class="jn-group jn-mobile-only" data-group="1" data-mobile-group="1">
+              <div class="jn-step">
+                <div class="jn-side jn-left jn-empty"></div>
+                <div class="jn-center">
+                  <div class="jn-node">✈️</div>
                 </div>
-              </div>
-              <div class="jn-tl-node">✈️</div>
-              <div class="jn-tl-spacer"></div>
-            </div>
-
-            <!-- Item 3 — direita -->
-            <div class="jn-tl-item jn-tl-right" data-tl="2">
-              <div class="jn-tl-spacer"></div>
-              <div class="jn-tl-node">🛬</div>
-              <div class="jn-tl-card-wrap">
-                <div class="jn-tl-card">
-                  <div class="jn-card-head"><div class="jn-card-icon">🛬</div><span class="jn-card-label">Chegou no destino</span></div>
-                  <h3 class="jn-card-title">Bem-vindo à cidade</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Como chegar ao imóvel</li>
-                    <li><span class="jn-dot"></span>Transporte do aeroporto</li>
-                    <li><span class="jn-dot"></span>Primeiras dicas da região</li>
-                    <li><span class="jn-dot"></span>Onde comer no primeiro dia</li>
-                  </ul>
+                <div class="jn-side jn-right">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">✈️</div>
+                      <span class="jn-card-label">No aeroporto</span>
+                    </div>
+                    <h3 class="jn-card-title">Embarque sem estresse</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lembrete de check-in online</li>
+                      <li><span class="jn-dot"></span>Horários e portões do voo</li>
+                      <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
+                      <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <!-- Item 4 — esquerda -->
-            <div class="jn-tl-item jn-tl-left" data-tl="3">
-              <div class="jn-tl-card-wrap">
-                <div class="jn-tl-card">
-                  <div class="jn-card-head"><div class="jn-card-icon">📍</div><span class="jn-card-label">Explorando</span></div>
-                  <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
-                    <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
-                    <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
-                    <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
-                  </ul>
+            <!-- Grupo 1 desktop / Grupo 2 mobile: Chegou no destino + Explorando -->
+            <div class="jn-group" data-group="1" data-mobile-group="2">
+              <div class="jn-step">
+                <div class="jn-side jn-left">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🛬</div>
+                      <span class="jn-card-label">Chegou no destino</span>
+                    </div>
+                    <h3 class="jn-card-title">Bem-vindo à cidade</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Como chegar ao imóvel</li>
+                      <li><span class="jn-dot"></span>Transporte do aeroporto</li>
+                      <li><span class="jn-dot"></span>Primeiras dicas da região</li>
+                      <li><span class="jn-dot"></span>Onde comer no primeiro dia</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="jn-center">
+                  <div class="jn-node">🛬</div>
+                </div>
+                <div class="jn-side jn-right jn-empty"></div>
+              </div>
+              <div class="jn-step jn-desktop-only">
+                <div class="jn-side jn-left jn-empty"></div>
+                <div class="jn-center">
+                  <div class="jn-node">📍</div>
+                </div>
+                <div class="jn-side jn-right">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">📍</div>
+                      <span class="jn-card-label">Explorando</span>
+                    </div>
+                    <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
+                      <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
+                      <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
+                      <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
-              <div class="jn-tl-node">📍</div>
-              <div class="jn-tl-spacer"></div>
             </div>
 
-            <!-- Item 5 — direita -->
-            <div class="jn-tl-item jn-tl-right" data-tl="4">
-              <div class="jn-tl-spacer"></div>
-              <div class="jn-tl-node">🏠</div>
-              <div class="jn-tl-card-wrap">
-                <div class="jn-tl-card">
-                  <div class="jn-card-head"><div class="jn-card-icon">🏠</div><span class="jn-card-label">Voltando pra casa</span></div>
-                  <h3 class="jn-card-title">Fim de viagem perfeito</h3>
-                  <ul class="jn-items">
-                    <li><span class="jn-dot"></span>Lembrete de checkout do imóvel</li>
-                    <li><span class="jn-dot"></span>Transporte de volta ao aeroporto</li>
-                    <li><span class="jn-dot"></span>Próximo destino sugerido</li>
-                    <li><span class="jn-dot"></span>Avaliação do anfitrião</li>
-                  </ul>
+            <!-- Grupo 3 mobile: Explorando (só aparece no mobile) -->
+            <div class="jn-group jn-mobile-only" data-group="2" data-mobile-group="3">
+              <div class="jn-step">
+                <div class="jn-side jn-left jn-empty"></div>
+                <div class="jn-center">
+                  <div class="jn-node">📍</div>
+                </div>
+                <div class="jn-side jn-right">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">📍</div>
+                      <span class="jn-card-label">Explorando</span>
+                    </div>
+                    <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
+                      <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
+                      <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
+                      <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
 
-          </div><!-- /track -->
-        </div><!-- /desktop-timeline -->
+            <!-- Grupo 2 desktop / Grupo 4 mobile: Voltando pra casa -->
+            <div class="jn-group" data-group="2" data-mobile-group="4">
+              <div class="jn-step">
+                <div class="jn-side jn-left">
+                  <div class="jn-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🏠</div>
+                      <span class="jn-card-label">Voltando pra casa</span>
+                    </div>
+                    <h3 class="jn-card-title">Fim de viagem perfeito</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lembrete de checkout do imóvel</li>
+                      <li><span class="jn-dot"></span>Transporte de volta ao aeroporto</li>
+                      <li><span class="jn-dot"></span>Próximo destino sugerido</li>
+                      <li><span class="jn-dot"></span>Avaliação do anfitrião</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="jn-center">
+                  <div class="jn-node">🏠</div>
+                </div>
+                <div class="jn-side jn-right jn-empty"></div>
+              </div>
+            </div>
 
-      </div><!-- /inner -->
-    </div><!-- /card-outer -->
-  </div><!-- /sticky -->
-</section>
+          </div><!-- /groups-wrapper -->
 
-<script>
-(function () {
-  var section      = document.querySelector('.jn-section');
-  var bgVideo      = section.querySelector('.jn-bg-video');
-  var progressDots = Array.from(section.querySelectorAll('.jn-progress-dot'));
+          <!-- Indicador de progresso -->
+          <div class="jn-progress">
+            <div class="jn-progress-dot active"></div>
+            <div class="jn-progress-dot"></div>
+            <div class="jn-progress-dot"></div>
+            <div class="jn-progress-dot"></div>
+            <div class="jn-progress-dot"></div>
+          </div>
 
-  var isMobile = function() { return window.innerWidth <= 768; };
+          <!-- ══ DESKTOP ONLY: timeline zigzag ══ -->
+          <div class="jn-desktop-timeline">
 
-  /* Mobile: grupos com fade */
-  var mobileGroups = Array.from(section.querySelectorAll('.jn-group[data-mobile-group]'))
-    .sort(function(a,b){ return +a.dataset.mobileGroup - +b.dataset.mobileGroup; });
+            <!-- Header centrado -->
+            <div class="jn-tl-header">
+              <div class="jn-pill">Do começo ao fim da viagem</div>
+              <h2 class="jn-title">O Nico te acompanha em <span class="jn-accent">tudo</span></h2>
+            </div>
 
-  /* Desktop: timeline items */
-  var tlItems = Array.from(section.querySelectorAll('.jn-tl-item'))
-    .sort(function(a,b){ return +a.dataset.tl - +b.dataset.tl; });
-  var tlLine  = section.querySelector('.jn-tl-line');
-  var totalTl = tlItems.length; /* 5 */
+            <!-- Track -->
+            <div class="jn-tl-track">
+              <!-- Linha vertical -->
+              <div class="jn-tl-line-wrap">
+                <div class="jn-tl-line"></div>
+              </div>
 
-  function getProgress() {
-    var rect      = section.getBoundingClientRect();
-    var sectionH  = section.offsetHeight;
-    var winH      = window.innerHeight;
-    var scrollable = sectionH - winH;
-    if (scrollable <= 0) return 0;
-    return Math.max(0, Math.min(1, -rect.top / scrollable));
-  }
+              <!-- Item 1 — direita -->
+              <div class="jn-tl-item jn-tl-right" data-tl="0">
+                <div class="jn-tl-spacer"></div>
+                <div class="jn-tl-node">🧳</div>
+                <div class="jn-tl-card-wrap">
+                  <div class="jn-tl-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🧳</div><span class="jn-card-label">Antes de viajar</span>
+                    </div>
+                    <h3 class="jn-card-title">Preparação da viagem</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lista de bagagem personalizada</li>
+                      <li><span class="jn-dot"></span>Dicas do clima no destino</li>
+                      <li><span class="jn-dot"></span>O que não pode esquecer</li>
+                      <li><span class="jn-dot"></span>Documentos necessários</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
 
-  function update() {
-    var progress = getProgress();
+              <!-- Item 2 — esquerda -->
+              <div class="jn-tl-item jn-tl-left" data-tl="1">
+                <div class="jn-tl-card-wrap">
+                  <div class="jn-tl-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">✈️</div><span class="jn-card-label">No aeroporto</span>
+                    </div>
+                    <h3 class="jn-card-title">Embarque sem estresse</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lembrete de check-in online</li>
+                      <li><span class="jn-dot"></span>Horários e portões do voo</li>
+                      <li><span class="jn-dot"></span>Alerta de bagagem despachada</li>
+                      <li><span class="jn-dot"></span>Dicas de lounge e franquias</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="jn-tl-node">✈️</div>
+                <div class="jn-tl-spacer"></div>
+              </div>
 
-    /* Vídeo sincronizado com scroll */
-    if (bgVideo && bgVideo.duration) {
-      bgVideo.currentTime = progress * bgVideo.duration;
-    }
+              <!-- Item 3 — direita -->
+              <div class="jn-tl-item jn-tl-right" data-tl="2">
+                <div class="jn-tl-spacer"></div>
+                <div class="jn-tl-node">🛬</div>
+                <div class="jn-tl-card-wrap">
+                  <div class="jn-tl-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🛬</div><span class="jn-card-label">Chegou no destino</span>
+                    </div>
+                    <h3 class="jn-card-title">Bem-vindo à cidade</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Como chegar ao imóvel</li>
+                      <li><span class="jn-dot"></span>Transporte do aeroporto</li>
+                      <li><span class="jn-dot"></span>Primeiras dicas da região</li>
+                      <li><span class="jn-dot"></span>Onde comer no primeiro dia</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
 
-    if (isMobile()) {
-      /* Mobile: um card por vez */
-      var total  = mobileGroups.length;
-      var idx    = Math.min(total - 1, Math.floor(progress * total));
-      mobileGroups.forEach(function(g, i) {
-        g.classList.toggle('jn-group-active', i === idx);
-      });
-      var dotIdx = Math.round((idx / (total - 1)) * (progressDots.length - 1));
-      progressDots.forEach(function(d, i) { d.classList.toggle('active', i === dotIdx); });
-    } else {
-      /* Desktop: timeline — cada item aparece acumulativamente */
-      var step = 1 / totalTl;
-      var visibleCount = 0;
-      tlItems.forEach(function(item, i) {
-        if (progress >= i * step) {
-          item.classList.add('jn-visible');
-          visibleCount = i + 1;
-        }
-      });
-      /* Linha cresce proporcionalmente entre os nós já revelados */
-      if (tlLine) {
-        var lineScale = visibleCount <= 1 ? 0 : (visibleCount - 1) / (totalTl - 1);
-        tlLine.style.transform = 'scaleY(' + lineScale + ')';
+              <!-- Item 4 — esquerda -->
+              <div class="jn-tl-item jn-tl-left" data-tl="3">
+                <div class="jn-tl-card-wrap">
+                  <div class="jn-tl-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">📍</div><span class="jn-card-label">Explorando</span>
+                    </div>
+                    <h3 class="jn-card-title">Roteiro no seu ritmo</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Roteiro diário personalizado</li>
+                      <li><span class="jn-dot"></span>Restaurantes, praias, passeios</li>
+                      <li><span class="jn-dot"></span>Dicas fora do circuito turístico</li>
+                      <li><span class="jn-dot"></span>Responde dúvidas em tempo real</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="jn-tl-node">📍</div>
+                <div class="jn-tl-spacer"></div>
+              </div>
+
+              <!-- Item 5 — direita -->
+              <div class="jn-tl-item jn-tl-right" data-tl="4">
+                <div class="jn-tl-spacer"></div>
+                <div class="jn-tl-node">🏠</div>
+                <div class="jn-tl-card-wrap">
+                  <div class="jn-tl-card">
+                    <div class="jn-card-head">
+                      <div class="jn-card-icon">🏠</div><span class="jn-card-label">Voltando pra casa</span>
+                    </div>
+                    <h3 class="jn-card-title">Fim de viagem perfeito</h3>
+                    <ul class="jn-items">
+                      <li><span class="jn-dot"></span>Lembrete de checkout do imóvel</li>
+                      <li><span class="jn-dot"></span>Transporte de volta ao aeroporto</li>
+                      <li><span class="jn-dot"></span>Próximo destino sugerido</li>
+                      <li><span class="jn-dot"></span>Avaliação do anfitrião</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- /track -->
+          </div><!-- /desktop-timeline -->
+
+        </div><!-- /inner -->
+      </div><!-- /card-outer -->
+    </div><!-- /sticky -->
+  </section>
+
+  <script>
+    (function () {
+      var section = document.querySelector('.jn-section');
+      var bgVideo = section.querySelector('.jn-bg-video');
+      var progressDots = Array.from(section.querySelectorAll('.jn-progress-dot'));
+
+      var isMobile = function () { return window.innerWidth <= 768; };
+
+      /* Mobile: grupos com fade */
+      var mobileGroups = Array.from(section.querySelectorAll('.jn-group[data-mobile-group]'))
+        .sort(function (a, b) { return +a.dataset.mobileGroup - +b.dataset.mobileGroup; });
+
+      /* Desktop: timeline items */
+      var tlItems = Array.from(section.querySelectorAll('.jn-tl-item'))
+        .sort(function (a, b) { return +a.dataset.tl - +b.dataset.tl; });
+      var tlLine = section.querySelector('.jn-tl-line');
+      var totalTl = tlItems.length; /* 5 */
+
+      function getProgress() {
+        var rect = section.getBoundingClientRect();
+        var sectionH = section.offsetHeight;
+        var winH = window.innerHeight;
+        var scrollable = sectionH - winH;
+        if (scrollable <= 0) return 0;
+        return Math.max(0, Math.min(1, -rect.top / scrollable));
       }
+
+      function update() {
+        var progress = getProgress();
+
+        /* Vídeo sincronizado com scroll */
+        if (bgVideo && bgVideo.duration) {
+          bgVideo.currentTime = progress * bgVideo.duration;
+        }
+
+        if (isMobile()) {
+          /* Mobile: um card por vez */
+          var total = mobileGroups.length;
+          var idx = Math.min(total - 1, Math.floor(progress * total));
+          mobileGroups.forEach(function (g, i) {
+            g.classList.toggle('jn-group-active', i === idx);
+          });
+          var dotIdx = Math.round((idx / (total - 1)) * (progressDots.length - 1));
+          progressDots.forEach(function (d, i) { d.classList.toggle('active', i === dotIdx); });
+        } else {
+          /* Desktop: timeline — cada item aparece acumulativamente */
+          var step = 1 / totalTl;
+          var visibleCount = 0;
+          tlItems.forEach(function (item, i) {
+            if (progress >= i * step) {
+              item.classList.add('jn-visible');
+              visibleCount = i + 1;
+            }
+          });
+          /* Linha cresce proporcionalmente entre os nós já revelados */
+          if (tlLine) {
+            var lineScale = visibleCount <= 1 ? 0 : (visibleCount - 1) / (totalTl - 1);
+            tlLine.style.transform = 'scaleY(' + lineScale + ')';
+          }
+        }
+      }
+
+      if (bgVideo) {
+        bgVideo.pause();
+        bgVideo.addEventListener('loadedmetadata', update);
+      }
+
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update, { passive: true });
+      update();
+    })();
+  </script>
+
+  <!-- ==================== NICO NA PRÁTICA ==================== -->
+  <style>
+    /* ── SEÇÃO 3 ── */
+    .np-section {
+      background: #FFF2E2;
+      padding: 100px 60px;
     }
-  }
 
-  if (bgVideo) {
-    bgVideo.pause();
-    bgVideo.addEventListener('loadedmetadata', update);
-  }
+    .np-header {
+      text-align: center;
+      margin-bottom: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
 
-  window.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update, { passive: true });
-  update();
-})();
-</script>
+    .np-pill {
+      display: inline-block;
+      background: #FF751F;
+      color: #FFF2E2;
+      font-family: 'Caldstone', serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+    }
 
-<!-- ==================== NICO NA PRÁTICA ==================== -->
-<style>
-  /* ── SEÇÃO 3 ── */
-  .np-section {
-    background: #FFF2E2;
-    padding: 100px 60px;
-  }
+    .np-title {
+      font-family: 'Caldstone', serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 40px;
+      color: #4D2C1A;
+      line-height: 1.15;
+    }
 
-  .np-header {
-    text-align: center;
-    margin-bottom: 60px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-  }
+    .np-title .np-accent {
+      color: #FF751F;
+    }
 
-  .np-pill {
-    display: inline-block;
-    background: #FF751F;
-    color: #FFF2E2;
-    font-family: 'Caldstone', serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 50px;
-  }
+    .np-subtitle {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      color: rgba(77, 44, 26, 0.6);
+      line-height: 1.6;
+    }
 
-  .np-title {
-    font-family: 'Caldstone', serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: 40px;
-    color: #4D2C1A;
-    line-height: 1.15;
-  }
-
-  .np-title .np-accent { color: #FF751F; }
-
-  .np-subtitle {
-    font-family: 'Poppins', sans-serif;
-    font-size: 15px;
-    color: rgba(77, 44, 26, 0.6);
-    line-height: 1.6;
-  }
-
-  /* ── GRID ── */
-  .np-grid {
-    display: grid;
-    grid-template-columns: 1fr 300px 1fr;
-    gap: 28px;
-    max-width: 900px;
-    margin: 0 auto;
-    align-items: start;
-  }
-
-  /* ── ITEMS LATERAIS ── */
-  .np-col {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .np-item {
-    display: flex;
-    flex-direction: row;
-    gap: 14px;
-    padding: 16px 0;
-    border-bottom: 0.5px solid rgba(77, 44, 26, 0.12);
-    cursor: pointer;
-    transition: opacity 0.2s;
-    align-items: flex-start;
-  }
-
-  .np-item:last-child { border-bottom: none; }
-
-  .np-item.inactive { opacity: 0.3; }
-
-  .np-item-icon {
-    width: 36px;
-    height: 36px;
-    min-width: 36px;
-    border-radius: 9px;
-    background: #F5DFC4;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 16px;
-    transition: background 0.2s;
-  }
-
-  .np-item.active .np-item-icon { background: #FF751F; }
-
-  .np-item-title {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 13px;
-    color: #4D2C1A;
-    margin-bottom: 3px;
-  }
-
-  .np-item-desc {
-    font-family: 'Poppins', sans-serif;
-    font-size: 11px;
-    color: rgba(77, 44, 26, 0.6);
-  }
-
-  /* ── CHAT CENTRAL ── */
-  .chat-center {
-    background: #ECE5DD;
-    border-radius: 16px;
-    overflow: hidden;
-    height: 340px;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 8px 32px rgba(77, 44, 26, 0.18);
-  }
-
-  .np-wa-header {
-    background: #3CA594;
-    padding: 10px 14px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-  }
-
-  .np-wa-avatar {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background: #FF751F;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 16px;
-    flex-shrink: 0;
-  }
-
-  .np-wa-info {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-  }
-
-  .np-wa-name {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 12px;
-    color: #fff;
-    line-height: 1.2;
-  }
-
-  .np-wa-status {
-    font-family: 'Poppins', sans-serif;
-    font-size: 10px;
-    color: rgba(255, 255, 255, 0.8);
-  }
-
-  .np-wa-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #4AE54A;
-    flex-shrink: 0;
-  }
-
-  .np-wa-messages {
-    padding: 14px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    flex: 1;
-    justify-content: center;
-    overflow: hidden;
-    background: #ECE5DD;
-  }
-
-  .np-msg-guest,
-  .np-msg-nico {
-    font-family: 'Poppins', sans-serif;
-    font-size: 11px;
-    color: #333;
-    padding: 8px 11px;
-    line-height: 1.5;
-    max-width: 85%;
-    word-wrap: break-word;
-  }
-
-  .np-msg-guest {
-    background: #fff;
-    border-radius: 0 8px 8px 8px;
-    align-self: flex-start;
-  }
-
-  .np-msg-nico {
-    background: #DCF8C6;
-    border-radius: 8px 0 8px 8px;
-    align-self: flex-end;
-  }
-
-  .np-msg-nico-name {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 10px;
-    color: #FF751F;
-    margin-bottom: 2px;
-  }
-
-  .np-msg-time {
-    font-family: 'Poppins', sans-serif;
-    font-size: 9px;
-    color: #999;
-    text-align: right;
-    margin-top: 2px;
-  }
-
-  /* ── CTA ── */
-  .np-cta {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin-top: 40px;
-  }
-
-  .np-cta-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: #FF751F;
-    color: #fff;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 15px;
-    padding: 14px 32px;
-    border-radius: 50px;
-    border: none;
-    cursor: pointer;
-    text-decoration: none;
-    transition: opacity 0.2s, transform 0.15s;
-  }
-
-  .np-cta-btn:hover {
-    opacity: 0.88;
-    transform: translateY(-1px);
-  }
-
-  .np-cta-note {
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    color: rgba(77, 44, 26, 0.5);
-  }
-
-  /* ── ANIMATIONS ── */
-  .np-anim {
-    opacity: 0;
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-
-  .np-anim-up    { transform: translateY(20px); }
-  .np-anim-left  { transform: translateX(-20px); }
-  .np-anim-right { transform: translateX(20px); }
-  .np-anim-scale { transform: scale(0.97); }
-
-  .np-anim.np-visible {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* ── MOBILE ── */
-  @media (max-width: 768px) {
-    .np-section { padding: 80px 24px; }
-    .np-title   { font-size: 30px; }
-
+    /* ── GRID ── */
     .np-grid {
-      grid-template-columns: 1fr;
+      display: grid;
+      grid-template-columns: 1fr 300px 1fr;
+      gap: 28px;
+      max-width: 900px;
+      margin: 0 auto;
+      align-items: start;
     }
 
+    /* ── ITEMS LATERAIS ── */
+    .np-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .np-item {
+      display: flex;
+      flex-direction: row;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 0.5px solid rgba(77, 44, 26, 0.12);
+      cursor: pointer;
+      transition: opacity 0.2s;
+      align-items: flex-start;
+    }
+
+    .np-item:last-child {
+      border-bottom: none;
+    }
+
+    .np-item.inactive {
+      opacity: 0.3;
+    }
+
+    .np-item-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border-radius: 9px;
+      background: #F5DFC4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: background 0.2s;
+    }
+
+    .np-item.active .np-item-icon {
+      background: #FF751F;
+    }
+
+    .np-item-title {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      color: #4D2C1A;
+      margin-bottom: 3px;
+    }
+
+    .np-item-desc {
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      color: rgba(77, 44, 26, 0.6);
+    }
+
+    /* ── CHAT CENTRAL ── */
     .chat-center {
-      height: 300px;
-      width: 100%;
+      background: #ECE5DD;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 340px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 32px rgba(77, 44, 26, 0.18);
     }
 
-    .np-col-right { order: 3; }
-  }
-</style>
+    .np-wa-header {
+      background: #3CA594;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
 
-<section class="np-section">
+    .np-wa-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #FF751F;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
 
-  <!-- Cabeçalho -->
-  <div class="np-header">
-    <div class="np-pill np-anim np-anim-up" style="transition-delay:0s;">Nico na prática</div>
-    <h2 class="np-title np-anim np-anim-up" style="transition-delay:0.15s;">Veja o Nico <span class="np-accent">respondendo de verdade</span></h2>
-    <p class="np-subtitle np-anim np-anim-up" style="transition-delay:0.3s;">Clique em um cenário e veja como o Nico conversa com o seu hóspede.</p>
-  </div>
+    .np-wa-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
 
-  <!-- Grid -->
-  <div class="np-grid">
+    .np-wa-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      color: #fff;
+      line-height: 1.2;
+    }
 
-    <!-- Coluna esquerda -->
-    <div class="np-col np-col-left">
-      <div class="np-item active np-anim np-anim-left" style="transition-delay:0.35s;" data-scenario="0">
-        <div class="np-item-icon">🗺️</div>
-        <div>
-          <div class="np-item-title">Pedindo um roteiro</div>
-          <div class="np-item-desc">Hóspede não sabe o que fazer no dia</div>
-        </div>
-      </div>
-      <div class="np-item inactive np-anim np-anim-left" style="transition-delay:0.5s;" data-scenario="1">
-        <div class="np-item-icon">🚗</div>
-        <div>
-          <div class="np-item-title">Dúvida de transporte</div>
-          <div class="np-item-desc">Como chegar de um ponto a outro</div>
-        </div>
-      </div>
-    </div>
+    .np-wa-status {
+      font-family: 'Poppins', sans-serif;
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.8);
+    }
 
-    <!-- Chat central -->
-    <div class="chat-center np-anim np-anim-scale" style="transition-delay:0.4s;transition-duration:0.6s;">
-      <div class="np-wa-header">
-        <div class="np-wa-avatar">🦥</div>
-        <div class="np-wa-info">
-          <span class="np-wa-name">Nico — Preguiça Viajante</span>
-          <span class="np-wa-status">online agora</span>
-        </div>
-        <div class="np-wa-dot"></div>
-      </div>
-      <div class="np-wa-messages" id="np-wa-messages"></div>
-    </div>
+    .np-wa-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4AE54A;
+      flex-shrink: 0;
+    }
 
-    <!-- Coluna direita -->
-    <div class="np-col np-col-right">
-      <div class="np-item inactive np-anim np-anim-right" style="transition-delay:0.35s;" data-scenario="2">
-        <div class="np-item-icon">🍽️</div>
-        <div>
-          <div class="np-item-title">Indicação de restaurante</div>
-          <div class="np-item-desc">Onde comer bem e perto</div>
-        </div>
-      </div>
-      <div class="np-item inactive np-anim np-anim-right" style="transition-delay:0.5s;" data-scenario="3">
-        <div class="np-item-icon">🧳</div>
-        <div>
-          <div class="np-item-title">Lista de bagagem</div>
-          <div class="np-item-desc">O que levar antes de viajar</div>
-        </div>
-      </div>
-    </div>
+    .np-wa-messages {
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+      justify-content: center;
+      overflow: hidden;
+      background: #ECE5DD;
+    }
 
-  </div>
+    .np-msg-guest,
+    .np-msg-nico {
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      color: #333;
+      padding: 8px 11px;
+      line-height: 1.5;
+      max-width: 85%;
+      word-wrap: break-word;
+    }
 
-  <!-- CTA -->
-  <div class="np-cta np-anim np-anim-up" style="transition-delay:0.6s;">
-    <a href="#" class="np-cta-btn">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.6 5.98L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.48-8.52ZM12 22c-1.85 0-3.66-.5-5.24-1.44l-.37-.22-3.87 1.02 1.03-3.77-.24-.38A9.95 9.95 0 0 1 2 12C2 6.48 6.48 2 12 2c2.67 0 5.18 1.04 7.07 2.93A9.95 9.95 0 0 1 22 12c0 5.52-4.48 10-10 10Zm5.46-7.37c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51H6.9c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.48.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" fill="currentColor"/>
-      </svg>
-      Fale com a gente
-    </a>
-    <p class="np-cta-note">Tire suas dúvidas antes de assinar.</p>
-  </div>
+    .np-msg-guest {
+      background: #fff;
+      border-radius: 0 8px 8px 8px;
+      align-self: flex-start;
+    }
 
-</section>
+    .np-msg-nico {
+      background: #DCF8C6;
+      border-radius: 8px 0 8px 8px;
+      align-self: flex-end;
+    }
 
-<script>
-(function () {
-  var conversations = [
-    [
-      { type: 'guest', text: 'Oi Nico! Cheguei em Natal. O que fazer hoje à tarde?' },
-      { type: 'nico',  text: '📍 Ponta Negra, 🌅 Via Costeira e 🍺 Bar do Caranguejo pra encerrar. Quer o roteiro com horários?' }
-    ],
-    [
-      { type: 'guest', text: 'Como chego do imóvel até o shopping?' },
-      { type: 'nico',  text: 'Uber: R$12–18 / Ônibus: linha 46 / Carro: 12min pela Av. Roberto Freire. Qual prefere? 🦥' }
-    ],
-    [
-      { type: 'guest', text: 'Onde janto bem? Quero peixe fresco e barato.' },
-      { type: 'nico',  text: 'Mercado do Peixe — ~R$25, sem erro 🐟 R. Dr. José Augusto Bezerra de Medeiros, abre às 18h.' }
-    ],
-    [
-      { type: 'guest', text: 'Vou viajar em 3 dias. O que não posso esquecer?' },
-      { type: 'nico',  text: '☑️ Protetor FPS 50+ ☑️ Repelente ☑️ Roupa leve ☑️ Sandália ☑️ Dinheiro em espécie. Quer a lista completa? 🌞' }
-    ]
-  ];
+    .np-msg-nico-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      color: #FF751F;
+      margin-bottom: 2px;
+    }
 
-  var messagesEl = document.getElementById('np-wa-messages');
-  var items = Array.from(document.querySelectorAll('.np-item[data-scenario]'));
+    .np-msg-time {
+      font-family: 'Poppins', sans-serif;
+      font-size: 9px;
+      color: #999;
+      text-align: right;
+      margin-top: 2px;
+    }
 
-  function renderConversation(index) {
-    messagesEl.innerHTML = '';
-    conversations[index].forEach(function (msg) {
-      var div = document.createElement('div');
-      div.className = msg.type === 'guest' ? 'np-msg-guest' : 'np-msg-nico';
+    /* ── CTA ── */
+    .np-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-top: 40px;
+    }
 
-      if (msg.type === 'nico') {
-        var nameEl = document.createElement('div');
-        nameEl.className = 'np-msg-nico-name';
-        nameEl.textContent = 'Nico';
-        div.appendChild(nameEl);
+    .np-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FF751F;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 32px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+
+    .np-cta-btn:hover {
+      opacity: 0.88;
+      transform: translateY(-1px);
+    }
+
+    .np-cta-note {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      color: rgba(77, 44, 26, 0.5);
+    }
+
+    /* ── ANIMATIONS ── */
+    .np-anim {
+      opacity: 0;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .np-anim-up {
+      transform: translateY(20px);
+    }
+
+    .np-anim-left {
+      transform: translateX(-20px);
+    }
+
+    .np-anim-right {
+      transform: translateX(20px);
+    }
+
+    .np-anim-scale {
+      transform: scale(0.97);
+    }
+
+    .np-anim.np-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .np-section {
+        padding: 80px 24px;
       }
 
-      var textEl = document.createElement('div');
-      textEl.innerHTML = msg.text.replace(/\n/g, '<br>');
-      div.appendChild(textEl);
+      .np-title {
+        font-size: 30px;
+      }
 
-      var timeEl = document.createElement('div');
-      timeEl.className = 'np-msg-time';
-      timeEl.textContent = 'agora';
-      div.appendChild(timeEl);
+      .np-grid {
+        grid-template-columns: 1fr;
+      }
 
-      messagesEl.appendChild(div);
-    });
-  }
+      .chat-center {
+        height: 300px;
+        width: 100%;
+      }
 
-  items.forEach(function (item) {
-    item.addEventListener('click', function () {
-      items.forEach(function (i) {
-        i.classList.remove('active');
-        i.classList.add('inactive');
-      });
-      item.classList.add('active');
-      item.classList.remove('inactive');
-      renderConversation(parseInt(item.dataset.scenario, 10));
-    });
-  });
-
-  renderConversation(0);
-
-  /* Intersection Observer — 20% viewport, dispara uma vez */
-  var animEls = Array.from(document.querySelectorAll('.np-section .np-anim'));
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('np-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.2 });
-    animEls.forEach(function (el) { observer.observe(el); });
-  } else {
-    animEls.forEach(function (el) { el.classList.add('np-visible'); });
-  }
-})();
-</script>
-
-<!-- ==================== PARA QUEM É O NICO ==================== -->
-<style>
-  /* ── SEÇÃO 4 ── */
-  .pw-section {
-    background: #FFF2E2;
-    padding: 100px 60px;
-  }
-
-  .pw-header {
-    text-align: center;
-    margin-bottom: 56px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-  }
-
-  .pw-pill {
-    display: inline-block;
-    background: #3CA594;
-    color: #FFF2E2;
-    font-family: 'Caldstone', serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 50px;
-  }
-
-  .pw-title {
-    font-family: 'Caldstone', serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: 40px;
-    color: #4D2C1A;
-    line-height: 1.15;
-  }
-
-  .pw-title .pw-accent { color: #FF751F; }
-
-  .pw-subtitle {
-    font-family: 'Poppins', sans-serif;
-    font-size: 15px;
-    color: rgba(77, 44, 26, 0.6);
-    line-height: 1.6;
-    max-width: 560px;
-  }
-
-  /* ── GRID ── */
-  .pw-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    max-width: 900px;
-    margin: 0 auto;
-  }
-
-  /* ── CARD ── */
-  .pw-card {
-    background: #fff;
-    border-radius: 14px;
-    border: 1.5px solid #F5DFC4;
-    transition: border-color 0.2s, transform 0.2s;
-    overflow: hidden;
-  }
-
-  .pw-card:hover {
-    border-color: #FF751F;
-    transform: translateY(-3px);
-  }
-
-  .pw-card-top {
-    padding: 24px 20px 16px;
-    border-bottom: 1.5px solid #F5DFC4;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .pw-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
-    background: #FFF2E2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 22px;
-  }
-
-  .pw-profile-label {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 10px;
-    color: #3CA594;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-  }
-
-  .pw-profile-name {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 15px;
-    color: #4D2C1A;
-  }
-
-  .pw-pain {
-    font-family: 'Poppins', sans-serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: 12px;
-    color: rgba(77, 44, 26, 0.65);
-    border-left: 2px solid #FF751F;
-    padding-left: 10px;
-    line-height: 1.55;
-  }
-
-  .pw-card-bottom {
-    padding: 16px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .pw-resolve-label {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-style: italic;
-    font-size: 11px;
-    color: #FF751F;
-  }
-
-  .pw-items {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-  }
-
-  .pw-items li {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 400;
-    font-size: 12px;
-    color: #4D2C1A;
-    line-height: 1.45;
-  }
-
-  .pw-dot {
-    width: 6px;
-    height: 6px;
-    min-width: 6px;
-    border-radius: 50%;
-    background: #3CA594;
-    margin-top: 5px;
-    flex-shrink: 0;
-  }
-
-  /* ── ANIMATIONS ── */
-  .pw-anim {
-    opacity: 0;
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-
-  .pw-anim-up { transform: translateY(20px); }
-
-  .pw-card-anim {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.5s ease, transform 0.5s ease;
-  }
-
-  .pw-anim.pw-visible,
-  .pw-card-anim.pw-visible {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* ── MOBILE ── */
-  @media (max-width: 768px) {
-    .pw-section { padding: 80px 24px; }
-    .pw-title   { font-size: 30px; }
-
-    .pw-grid {
-      grid-template-columns: 1fr;
+      .np-col-right {
+        order: 3;
+      }
     }
-  }
-</style>
+  </style>
 
-<section class="pw-section">
+  <section class="np-section">
 
-  <!-- Cabeçalho -->
-  <div class="pw-header">
-    <div class="pw-pill pw-anim pw-anim-up" style="transition-delay:0s;">Para quem é o Nico</div>
-    <h2 class="pw-title pw-anim pw-anim-up" style="transition-delay:0.15s;">Feito pra quem <span class="pw-accent">recebe hóspedes</span></h2>
-    <p class="pw-subtitle pw-anim pw-anim-up" style="transition-delay:0.3s;">Se você aluga imóvel por temporada e quer que seu hóspede tenha uma experiência memorável, o Nico é pra você.</p>
-  </div>
-
-  <!-- Grid de cards -->
-  <div class="pw-grid">
-
-    <!-- Card 1 -->
-    <div class="pw-card pw-card-anim" style="transition-delay:0.35s;">
-      <div class="pw-card-top">
-        <div class="pw-icon">🏠</div>
-        <div class="pw-profile-label">Perfil 1</div>
-        <div class="pw-profile-name">Dono de imóvel no Airbnb</div>
-        <p class="pw-pain">"Meus hóspedes me mandam mensagem o tempo todo perguntando o que fazer na cidade."</p>
-      </div>
-      <div class="pw-card-bottom">
-        <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
-        <ul class="pw-items">
-          <li><span class="pw-dot"></span>Responde todas as dúvidas no lugar de você</li>
-          <li><span class="pw-dot"></span>Monta roteiros personalizados pra cada hóspede</li>
-          <li><span class="pw-dot"></span>Disponível 24h — você não precisa responder à meia-noite</li>
-        </ul>
-      </div>
+    <!-- Cabeçalho -->
+    <div class="np-header">
+      <div class="np-pill np-anim np-anim-up" style="transition-delay:0s;">Nico na prática</div>
+      <h2 class="np-title np-anim np-anim-up" style="transition-delay:0.15s;">Veja o Nico <span
+          class="np-accent">respondendo de verdade</span></h2>
+      <p class="np-subtitle np-anim np-anim-up" style="transition-delay:0.3s;">Clique em um cenário e veja como o Nico
+        conversa com o seu hóspede.</p>
     </div>
 
-    <!-- Card 2 -->
-    <div class="pw-card pw-card-anim" style="transition-delay:0.5s;">
-      <div class="pw-card-top">
-        <div class="pw-icon">🏢</div>
-        <div class="pw-profile-label">Perfil 2</div>
-        <div class="pw-profile-name">Agência de locação por temporada</div>
-        <p class="pw-pain">"Gerenciamos dezenas de imóveis e não conseguimos dar atenção individual pra cada hóspede."</p>
+    <!-- Grid -->
+    <div class="np-grid">
+
+      <!-- Coluna esquerda -->
+      <div class="np-col np-col-left">
+        <div class="np-item active np-anim np-anim-left" style="transition-delay:0.35s;" data-scenario="0">
+          <div class="np-item-icon">🗺️</div>
+          <div>
+            <div class="np-item-title">Pedindo um roteiro</div>
+            <div class="np-item-desc">Hóspede não sabe o que fazer no dia</div>
+          </div>
+        </div>
+        <div class="np-item inactive np-anim np-anim-left" style="transition-delay:0.5s;" data-scenario="1">
+          <div class="np-item-icon">🚗</div>
+          <div>
+            <div class="np-item-title">Dúvida de transporte</div>
+            <div class="np-item-desc">Como chegar de um ponto a outro</div>
+          </div>
+        </div>
       </div>
-      <div class="pw-card-bottom">
-        <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
-        <ul class="pw-items">
-          <li><span class="pw-dot"></span>Escala o atendimento sem contratar mais pessoas</li>
-          <li><span class="pw-dot"></span>Cada imóvel tem seu próprio Nico configurado</li>
-          <li><span class="pw-dot"></span>Reduz reclamações e aumenta avaliações positivas</li>
-        </ul>
+
+      <!-- Chat central -->
+      <div class="chat-center np-anim np-anim-scale" style="transition-delay:0.4s;transition-duration:0.6s;">
+        <div class="np-wa-header">
+          <div class="np-wa-avatar">🦥</div>
+          <div class="np-wa-info">
+            <span class="np-wa-name">Nico — Preguiça Viajante</span>
+            <span class="np-wa-status">online agora</span>
+          </div>
+          <div class="np-wa-dot"></div>
+        </div>
+        <div class="np-wa-messages" id="np-wa-messages"></div>
       </div>
+
+      <!-- Coluna direita -->
+      <div class="np-col np-col-right">
+        <div class="np-item inactive np-anim np-anim-right" style="transition-delay:0.35s;" data-scenario="2">
+          <div class="np-item-icon">🍽️</div>
+          <div>
+            <div class="np-item-title">Indicação de restaurante</div>
+            <div class="np-item-desc">Onde comer bem e perto</div>
+          </div>
+        </div>
+        <div class="np-item inactive np-anim np-anim-right" style="transition-delay:0.5s;" data-scenario="3">
+          <div class="np-item-icon">🧳</div>
+          <div>
+            <div class="np-item-title">Lista de bagagem</div>
+            <div class="np-item-desc">O que levar antes de viajar</div>
+          </div>
+        </div>
+      </div>
+
     </div>
 
-    <!-- Card 3 -->
-    <div class="pw-card pw-card-anim" style="transition-delay:0.65s;">
-      <div class="pw-card-top">
-        <div class="pw-icon">🗂️</div>
-        <div class="pw-profile-label">Perfil 3</div>
-        <div class="pw-profile-name">Anfitrião com múltiplos imóveis</div>
-        <p class="pw-pain">"Tenho 4 imóveis em cidades diferentes e é impossível conhecer cada destino a fundo."</p>
-      </div>
-      <div class="pw-card-bottom">
-        <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
-        <ul class="pw-items">
-          <li><span class="pw-dot"></span>Nico conhece cada destino melhor que qualquer guia</li>
-          <li><span class="pw-dot"></span>Configurado para cada imóvel e região</li>
-          <li><span class="pw-dot"></span>Você oferece experiência local em qualquer cidade</li>
-        </ul>
-      </div>
+    <!-- CTA -->
+    <div class="np-cta np-anim np-anim-up" style="transition-delay:0.6s;">
+      <a href="#" class="np-cta-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <path
+            d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.6 5.98L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.48-8.52ZM12 22c-1.85 0-3.66-.5-5.24-1.44l-.37-.22-3.87 1.02 1.03-3.77-.24-.38A9.95 9.95 0 0 1 2 12C2 6.48 6.48 2 12 2c2.67 0 5.18 1.04 7.07 2.93A9.95 9.95 0 0 1 22 12c0 5.52-4.48 10-10 10Zm5.46-7.37c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51H6.9c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.48.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"
+            fill="currentColor" />
+        </svg>
+        Fale com a gente
+      </a>
+      <p class="np-cta-note">Tire suas dúvidas antes de assinar.</p>
     </div>
 
-  </div>
-</section>
+  </section>
 
-<script>
-(function () {
-  var headEls = Array.from(document.querySelectorAll('.pw-section .pw-anim'));
-  var cardEls = Array.from(document.querySelectorAll('.pw-section .pw-card-anim'));
-  var allEls  = headEls.concat(cardEls);
+  <script>
+    (function () {
+      var conversations = [
+        [
+          { type: 'guest', text: 'Oi Nico! Cheguei em Natal. O que fazer hoje à tarde?' },
+          { type: 'nico', text: '📍 Ponta Negra, 🌅 Via Costeira e 🍺 Bar do Caranguejo pra encerrar. Quer o roteiro com horários?' }
+        ],
+        [
+          { type: 'guest', text: 'Como chego do imóvel até o shopping?' },
+          { type: 'nico', text: 'Uber: R$12–18 / Ônibus: linha 46 / Carro: 12min pela Av. Roberto Freire. Qual prefere? 🦥' }
+        ],
+        [
+          { type: 'guest', text: 'Onde janto bem? Quero peixe fresco e barato.' },
+          { type: 'nico', text: 'Mercado do Peixe — ~R$25, sem erro 🐟 R. Dr. José Augusto Bezerra de Medeiros, abre às 18h.' }
+        ],
+        [
+          { type: 'guest', text: 'Vou viajar em 3 dias. O que não posso esquecer?' },
+          { type: 'nico', text: '☑️ Protetor FPS 50+ ☑️ Repelente ☑️ Roupa leve ☑️ Sandália ☑️ Dinheiro em espécie. Quer a lista completa? 🌞' }
+        ]
+      ];
 
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('pw-visible');
-          observer.unobserve(entry.target);
-        }
+      var messagesEl = document.getElementById('np-wa-messages');
+      var items = Array.from(document.querySelectorAll('.np-item[data-scenario]'));
+
+      function renderConversation(index) {
+        messagesEl.innerHTML = '';
+        conversations[index].forEach(function (msg) {
+          var div = document.createElement('div');
+          div.className = msg.type === 'guest' ? 'np-msg-guest' : 'np-msg-nico';
+
+          if (msg.type === 'nico') {
+            var nameEl = document.createElement('div');
+            nameEl.className = 'np-msg-nico-name';
+            nameEl.textContent = 'Nico';
+            div.appendChild(nameEl);
+          }
+
+          var textEl = document.createElement('div');
+          textEl.innerHTML = msg.text.replace(/\n/g, '<br>');
+          div.appendChild(textEl);
+
+          var timeEl = document.createElement('div');
+          timeEl.className = 'np-msg-time';
+          timeEl.textContent = 'agora';
+          div.appendChild(timeEl);
+
+          messagesEl.appendChild(div);
+        });
+      }
+
+      items.forEach(function (item) {
+        item.addEventListener('click', function () {
+          items.forEach(function (i) {
+            i.classList.remove('active');
+            i.classList.add('inactive');
+          });
+          item.classList.add('active');
+          item.classList.remove('inactive');
+          renderConversation(parseInt(item.dataset.scenario, 10));
+        });
       });
-    }, { threshold: 0.2 });
-    allEls.forEach(function (el) { observer.observe(el); });
-  } else {
-    allEls.forEach(function (el) { el.classList.add('pw-visible'); });
-  }
-})();
-</script>
 
-<!-- ==================== POR QUE VALE A PENA ==================== -->
-<style>
-  /* ── SEÇÃO 5 ── */
-  .vp-section {
-    background: #4D2C1A;
-    padding: 100px 60px;
-    position: relative;
-    overflow: hidden;
-  }
+      renderConversation(0);
 
-  /* ── DECORATIVOS ── */
-  .vp-deco-circle-tr {
-    position: absolute;
-    top: -80px;
-    right: -80px;
-    width: 260px;
-    height: 260px;
-    border-radius: 50%;
-    border: 40px solid rgba(255, 117, 31, 0.08);
-    pointer-events: none;
-  }
+      /* Intersection Observer — 20% viewport, dispara uma vez */
+      var animEls = Array.from(document.querySelectorAll('.np-section .np-anim'));
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('np-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        animEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        animEls.forEach(function (el) { el.classList.add('np-visible'); });
+      }
+    })();
+  </script>
 
-  .vp-deco-circle-bl {
-    position: absolute;
-    bottom: -60px;
-    left: -60px;
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    border: 30px solid rgba(60, 165, 148, 0.08);
-    pointer-events: none;
-  }
+  <!-- ==================== PARA QUEM É O NICO ==================== -->
+  <style>
+    /* ── SEÇÃO 4 ── */
+    .pw-section {
+      background: #FFF2E2;
+      padding: 100px 60px;
+    }
 
-  .vp-deco-dots {
-    position: absolute;
-    top: 30px;
-    left: 30px;
-    display: grid;
-    grid-template-columns: repeat(5, 4px);
-    grid-template-rows: repeat(4, 4px);
-    gap: 8px;
-    pointer-events: none;
-  }
+    .pw-header {
+      text-align: center;
+      margin-bottom: 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
 
-  .vp-deco-dots span {
-    display: block;
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: rgba(255, 242, 226, 0.12);
-  }
+    .pw-pill {
+      display: inline-block;
+      background: #3CA594;
+      color: #FFF2E2;
+      font-family: 'Caldstone', serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+    }
 
-  /* ── CABEÇALHO ── */
-  .vp-header {
-    text-align: center;
-    margin-bottom: 56px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    position: relative;
-    z-index: 1;
-  }
+    .pw-title {
+      font-family: 'Caldstone', serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 40px;
+      color: #4D2C1A;
+      line-height: 1.15;
+    }
 
-  .vp-pill {
-    display: inline-block;
-    background: #FF751F;
-    color: #FFF2E2;
-    font-family: 'Caldstone', serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 50px;
-  }
+    .pw-title .pw-accent {
+      color: #FF751F;
+    }
 
-  .vp-title {
-    font-family: 'Caldstone', serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: 40px;
-    color: #FFF2E2;
-    line-height: 1.15;
-  }
+    .pw-subtitle {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      color: rgba(77, 44, 26, 0.6);
+      line-height: 1.6;
+      max-width: 560px;
+    }
 
-  .vp-title .vp-accent { color: #FF751F; }
+    /* ── GRID ── */
+    .pw-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
 
-  .vp-subtitle {
-    font-family: 'Poppins', sans-serif;
-    font-size: 15px;
-    color: rgba(255, 242, 226, 0.55);
-    line-height: 1.6;
-  }
+    /* ── CARD ── */
+    .pw-card {
+      background: #fff;
+      border-radius: 14px;
+      border: 1.5px solid #F5DFC4;
+      transition: border-color 0.2s, transform 0.2s;
+      overflow: hidden;
+    }
 
-  /* ── GRID COMPARAÇÃO ── */
-  .vp-compare-grid {
-    display: grid;
-    grid-template-columns: 1fr 64px 1fr;
-    max-width: 820px;
-    margin: 0 auto;
-    align-items: stretch;
-    position: relative;
-    z-index: 1;
-  }
+    .pw-card:hover {
+      border-color: #FF751F;
+      transform: translateY(-3px);
+    }
 
-  /* ── COLUNA ESQUERDA ── */
-  .vp-col-before {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 16px;
-    overflow: hidden;
-  }
+    .pw-card-top {
+      padding: 24px 20px 16px;
+      border-bottom: 1.5px solid #F5DFC4;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
 
-  .vp-col-header {
-    padding: 22px 22px 18px;
-  }
+    .pw-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #FFF2E2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
 
-  .vp-col-label {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    margin-bottom: 8px;
-  }
+    .pw-profile-label {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      color: #3CA594;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
 
-  .vp-col-before .vp-col-label { color: rgba(255, 242, 226, 0.4); }
-  .vp-col-after  .vp-col-label { color: rgba(255, 242, 226, 0.75); }
+    .pw-profile-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: #4D2C1A;
+    }
 
-  .vp-col-title-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
+    .pw-pain {
+      font-family: 'Poppins', sans-serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 12px;
+      color: rgba(77, 44, 26, 0.65);
+      border-left: 2px solid #FF751F;
+      padding-left: 10px;
+      line-height: 1.55;
+    }
 
-  .vp-col-emoji { font-size: 22px; line-height: 1; }
+    .pw-card-bottom {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
 
-  .vp-col-title {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 17px;
-  }
+    .pw-resolve-label {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: 11px;
+      color: #FF751F;
+    }
 
-  .vp-col-before .vp-col-title { color: rgba(255, 242, 226, 0.55); }
-  .vp-col-after  .vp-col-title { color: #FFF2E2; }
+    .pw-items {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
 
-  .vp-col-divider {
-    height: 1px;
-    margin: 0 22px;
-  }
+    .pw-items li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: #4D2C1A;
+      line-height: 1.45;
+    }
 
-  .vp-col-before .vp-col-divider { background: rgba(255, 255, 255, 0.08); }
-  .vp-col-after  .vp-col-divider { background: rgba(255, 255, 255, 0.2); }
+    .pw-dot {
+      width: 6px;
+      height: 6px;
+      min-width: 6px;
+      border-radius: 50%;
+      background: #3CA594;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
 
-  .vp-col-items {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-  }
+    /* ── ANIMATIONS ── */
+    .pw-anim {
+      opacity: 0;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
 
-  .vp-col-items li {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 13px 22px;
-  }
+    .pw-anim-up {
+      transform: translateY(20px);
+    }
 
-  .vp-item-icon {
-    width: 24px;
-    height: 24px;
-    min-width: 24px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 11px;
-    flex-shrink: 0;
-  }
+    .pw-card-anim {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
 
-  .vp-col-before .vp-item-icon {
-    background: rgba(255, 255, 255, 0.08);
-    color: rgba(255, 242, 226, 0.5);
-  }
+    .pw-anim.pw-visible,
+    .pw-card-anim.pw-visible {
+      opacity: 1;
+      transform: none;
+    }
 
-  .vp-col-after .vp-item-icon {
-    background: rgba(255, 255, 255, 0.25);
-    color: #FFF2E2;
-  }
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .pw-section {
+        padding: 80px 24px;
+      }
 
-  .vp-item-text {
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 1.45;
-  }
+      .pw-title {
+        font-size: 30px;
+      }
 
-  .vp-col-before .vp-item-text { color: rgba(255, 242, 226, 0.45); }
-  .vp-col-after  .vp-item-text { color: #FFF2E2; }
+      .pw-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 
-  /* ── COLUNA CENTRAL ── */
-  .vp-col-vs {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0;
-  }
+  <section class="pw-section">
 
-  .vp-vs-line {
-    width: 2px;
-    height: 120px;
-    background: repeating-linear-gradient(
-      to bottom,
-      rgba(255, 117, 31, 0.4) 0px,
-      rgba(255, 117, 31, 0.4) 5px,
-      transparent 5px,
-      transparent 11px
-    );
-  }
+    <!-- Cabeçalho -->
+    <div class="pw-header">
+      <div class="pw-pill pw-anim pw-anim-up" style="transition-delay:0s;">Para quem é o Nico</div>
+      <h2 class="pw-title pw-anim pw-anim-up" style="transition-delay:0.15s;">Feito pra quem <span
+          class="pw-accent">recebe hóspedes</span></h2>
+      <p class="pw-subtitle pw-anim pw-anim-up" style="transition-delay:0.3s;">Se você aluga imóvel por temporada e quer
+        que seu hóspede tenha uma experiência memorável, o Nico é pra você.</p>
+    </div>
 
-  .vp-vs-circle {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: #FF751F;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 13px;
-    color: #FFF2E2;
-    box-shadow: 0 0 0 6px rgba(255, 117, 31, 0.2), 0 0 0 12px rgba(255, 117, 31, 0.08);
-    flex-shrink: 0;
-  }
+    <!-- Grid de cards -->
+    <div class="pw-grid">
 
-  /* ── COLUNA DIREITA ── */
-  .vp-col-after {
-    background: linear-gradient(160deg, #FF751F 0%, #e05a00 100%);
-    border: 1px solid #FF751F;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 0 40px rgba(255, 117, 31, 0.25);
-  }
+      <!-- Card 1 -->
+      <div class="pw-card pw-card-anim" style="transition-delay:0.35s;">
+        <div class="pw-card-top">
+          <div class="pw-icon">🏠</div>
+          <div class="pw-profile-label">Perfil 1</div>
+          <div class="pw-profile-name">Dono de imóvel no Airbnb</div>
+          <p class="pw-pain">"Meus hóspedes me mandam mensagem o tempo todo perguntando o que fazer na cidade."</p>
+        </div>
+        <div class="pw-card-bottom">
+          <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
+          <ul class="pw-items">
+            <li><span class="pw-dot"></span>Responde todas as dúvidas no lugar de você</li>
+            <li><span class="pw-dot"></span>Monta roteiros personalizados pra cada hóspede</li>
+            <li><span class="pw-dot"></span>Disponível 24h — você não precisa responder à meia-noite</li>
+          </ul>
+        </div>
+      </div>
 
-  /* ── STATS GRID ── */
-  .vp-stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-    max-width: 820px;
-    margin: 36px auto 0;
-    position: relative;
-    z-index: 1;
-  }
+      <!-- Card 2 -->
+      <div class="pw-card pw-card-anim" style="transition-delay:0.5s;">
+        <div class="pw-card-top">
+          <div class="pw-icon">🏢</div>
+          <div class="pw-profile-label">Perfil 2</div>
+          <div class="pw-profile-name">Agência de locação por temporada</div>
+          <p class="pw-pain">"Gerenciamos dezenas de imóveis e não conseguimos dar atenção individual pra cada hóspede."
+          </p>
+        </div>
+        <div class="pw-card-bottom">
+          <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
+          <ul class="pw-items">
+            <li><span class="pw-dot"></span>Escala o atendimento sem contratar mais pessoas</li>
+            <li><span class="pw-dot"></span>Cada imóvel tem seu próprio Nico configurado</li>
+            <li><span class="pw-dot"></span>Reduz reclamações e aumenta avaliações positivas</li>
+          </ul>
+        </div>
+      </div>
 
-  .vp-stat {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 12px;
-    padding: 18px 16px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-  }
+      <!-- Card 3 -->
+      <div class="pw-card pw-card-anim" style="transition-delay:0.65s;">
+        <div class="pw-card-top">
+          <div class="pw-icon">🗂️</div>
+          <div class="pw-profile-label">Perfil 3</div>
+          <div class="pw-profile-name">Anfitrião com múltiplos imóveis</div>
+          <p class="pw-pain">"Tenho 4 imóveis em cidades diferentes e é impossível conhecer cada destino a fundo."</p>
+        </div>
+        <div class="pw-card-bottom">
+          <div class="pw-resolve-label">Relaxa, o Nico resolve 🦥</div>
+          <ul class="pw-items">
+            <li><span class="pw-dot"></span>Nico conhece cada destino melhor que qualquer guia</li>
+            <li><span class="pw-dot"></span>Configurado para cada imóvel e região</li>
+            <li><span class="pw-dot"></span>Você oferece experiência local em qualquer cidade</li>
+          </ul>
+        </div>
+      </div>
 
-  .vp-stat::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: #FF751F;
-  }
+    </div>
+  </section>
 
-  .vp-stat-number {
-    font-family: 'Caldstone', serif;
-    font-weight: 600;
-    font-size: 28px;
-    color: #FF751F;
-    line-height: 1;
-    margin-bottom: 6px;
-  }
+  <script>
+    (function () {
+      var headEls = Array.from(document.querySelectorAll('.pw-section .pw-anim'));
+      var cardEls = Array.from(document.querySelectorAll('.pw-section .pw-card-anim'));
+      var allEls = headEls.concat(cardEls);
 
-  .vp-stat-label {
-    font-family: 'Poppins', sans-serif;
-    font-size: 11px;
-    color: rgba(255, 242, 226, 0.5);
-    line-height: 1.4;
-  }
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('pw-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        allEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        allEls.forEach(function (el) { el.classList.add('pw-visible'); });
+      }
+    })();
+  </script>
 
-  /* ── ANIMATIONS ── */
-  .vp-anim {
-    opacity: 0;
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
+  <!-- ==================== POR QUE VALE A PENA ==================== -->
+  <style>
+    /* ── SEÇÃO 5 ── */
+    .vp-section {
+      background: #4D2C1A;
+      padding: 100px 60px;
+      position: relative;
+      overflow: hidden;
+    }
 
-  .vp-anim-up    { transform: translateY(20px); }
-  .vp-anim-left  { transform: translateX(-30px); }
-  .vp-anim-right { transform: translateX(30px); }
-  .vp-anim-scale { transform: scale(0.5); }
+    /* ── DECORATIVOS ── */
+    .vp-deco-circle-tr {
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 40px solid rgba(255, 117, 31, 0.08);
+      pointer-events: none;
+    }
 
-  .vp-anim.vp-visible { opacity: 1; transform: none; }
+    .vp-deco-circle-bl {
+      position: absolute;
+      bottom: -60px;
+      left: -60px;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 30px solid rgba(60, 165, 148, 0.08);
+      pointer-events: none;
+    }
 
-  /* ── MOBILE ── */
-  @media (max-width: 768px) {
-    .vp-section { padding: 80px 24px; }
-    .vp-title   { font-size: 30px; }
+    .vp-deco-dots {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      display: grid;
+      grid-template-columns: repeat(5, 4px);
+      grid-template-rows: repeat(4, 4px);
+      gap: 8px;
+      pointer-events: none;
+    }
 
+    .vp-deco-dots span {
+      display: block;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: rgba(255, 242, 226, 0.12);
+    }
+
+    /* ── CABEÇALHO ── */
+    .vp-header {
+      text-align: center;
+      margin-bottom: 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .vp-pill {
+      display: inline-block;
+      background: #FF751F;
+      color: #FFF2E2;
+      font-family: 'Caldstone', serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 50px;
+    }
+
+    .vp-title {
+      font-family: 'Caldstone', serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 40px;
+      color: #FFF2E2;
+      line-height: 1.15;
+    }
+
+    .vp-title .vp-accent {
+      color: #FF751F;
+    }
+
+    .vp-subtitle {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      color: rgba(255, 242, 226, 0.55);
+      line-height: 1.6;
+    }
+
+    /* ── GRID COMPARAÇÃO ── */
     .vp-compare-grid {
-      grid-template-columns: 1fr;
+      display: grid;
+      grid-template-columns: 1fr 64px 1fr;
+      max-width: 820px;
+      margin: 0 auto;
+      align-items: stretch;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── COLUNA ESQUERDA ── */
+    .vp-col-before {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .vp-col-header {
+      padding: 22px 22px 18px;
+    }
+
+    .vp-col-label {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+    }
+
+    .vp-col-before .vp-col-label {
+      color: rgba(255, 242, 226, 0.4);
+    }
+
+    .vp-col-after .vp-col-label {
+      color: rgba(255, 242, 226, 0.75);
+    }
+
+    .vp-col-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vp-col-emoji {
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    .vp-col-title {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+    }
+
+    .vp-col-before .vp-col-title {
+      color: rgba(255, 242, 226, 0.55);
+    }
+
+    .vp-col-after .vp-col-title {
+      color: #FFF2E2;
+    }
+
+    .vp-col-divider {
+      height: 1px;
+      margin: 0 22px;
+    }
+
+    .vp-col-before .vp-col-divider {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .vp-col-after .vp-col-divider {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .vp-col-items {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .vp-col-items li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 22px;
+    }
+
+    .vp-item-icon {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+
+    .vp-col-before .vp-item-icon {
+      background: rgba(255, 255, 255, 0.08);
+      color: rgba(255, 242, 226, 0.5);
+    }
+
+    .vp-col-after .vp-item-icon {
+      background: rgba(255, 255, 255, 0.25);
+      color: #FFF2E2;
+    }
+
+    .vp-item-text {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .vp-col-before .vp-item-text {
+      color: rgba(255, 242, 226, 0.45);
+    }
+
+    .vp-col-after .vp-item-text {
+      color: #FFF2E2;
+    }
+
+    /* ── COLUNA CENTRAL ── */
+    .vp-col-vs {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       gap: 0;
     }
 
-    .vp-col-vs {
-      flex-direction: row;
+    .vp-vs-line {
+      width: 2px;
+      height: 120px;
+      background: repeating-linear-gradient(to bottom,
+          rgba(255, 117, 31, 0.4) 0px,
+          rgba(255, 117, 31, 0.4) 5px,
+          transparent 5px,
+          transparent 11px);
+    }
+
+    .vp-vs-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #FF751F;
+      display: flex;
+      align-items: center;
       justify-content: center;
-      padding: 16px 0;
-      gap: 12px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      color: #FFF2E2;
+      box-shadow: 0 0 0 6px rgba(255, 117, 31, 0.2), 0 0 0 12px rgba(255, 117, 31, 0.08);
+      flex-shrink: 0;
     }
 
-    .vp-vs-line { display: none; }
+    /* ── COLUNA DIREITA ── */
+    .vp-col-after {
+      background: linear-gradient(160deg, #FF751F 0%, #e05a00 100%);
+      border: 1px solid #FF751F;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(255, 117, 31, 0.25);
+    }
 
+    /* ── STATS GRID ── */
     .vp-stats {
-      grid-template-columns: repeat(2, 1fr);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 820px;
+      margin: 36px auto 0;
+      position: relative;
+      z-index: 1;
     }
-  }
-</style>
 
-<section class="vp-section">
+    .vp-stat {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 18px 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
 
-  <!-- Decorativos -->
-  <div class="vp-deco-circle-tr" aria-hidden="true"></div>
-  <div class="vp-deco-circle-bl" aria-hidden="true"></div>
-  <div class="vp-deco-dots" aria-hidden="true">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
+    .vp-stat::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: #FF751F;
+    }
 
-  <!-- Cabeçalho -->
-  <div class="vp-header">
-    <div class="vp-pill vp-anim vp-anim-up" style="transition-delay:0s;">Por que vale a pena</div>
-    <h2 class="vp-title vp-anim vp-anim-up" style="transition-delay:0.15s;">A diferença que o Nico <span class="vp-accent">faz de verdade</span></h2>
-    <p class="vp-subtitle vp-anim vp-anim-up" style="transition-delay:0.3s;">Veja o antes e o depois de ter o Nico cuidando dos seus hóspedes.</p>
-  </div>
+    .vp-stat-number {
+      font-family: 'Caldstone', serif;
+      font-weight: 600;
+      font-size: 28px;
+      color: #FF751F;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
 
-  <!-- Grid comparação -->
-  <div class="vp-compare-grid">
+    .vp-stat-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      color: rgba(255, 242, 226, 0.5);
+      line-height: 1.4;
+    }
 
-    <!-- Antes -->
-    <div class="vp-col-before vp-anim vp-anim-left" style="transition-delay:0.35s;transition-duration:0.6s;">
-      <div class="vp-col-header">
-        <div class="vp-col-label">Antes</div>
-        <div class="vp-col-title-row">
-          <span class="vp-col-emoji">😓</span>
-          <span class="vp-col-title">Sem o Nico</span>
+    /* ── ANIMATIONS ── */
+    .vp-anim {
+      opacity: 0;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .vp-anim-up {
+      transform: translateY(20px);
+    }
+
+    .vp-anim-left {
+      transform: translateX(-30px);
+    }
+
+    .vp-anim-right {
+      transform: translateX(30px);
+    }
+
+    .vp-anim-scale {
+      transform: scale(0.5);
+    }
+
+    .vp-anim.vp-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      .vp-section {
+        padding: 80px 24px;
+      }
+
+      .vp-title {
+        font-size: 30px;
+      }
+
+      .vp-compare-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .vp-col-vs {
+        flex-direction: row;
+        justify-content: center;
+        padding: 16px 0;
+        gap: 12px;
+      }
+
+      .vp-vs-line {
+        display: none;
+      }
+
+      .vp-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+
+  <section class="vp-section">
+
+    <!-- Decorativos -->
+    <div class="vp-deco-circle-tr" aria-hidden="true"></div>
+    <div class="vp-deco-circle-bl" aria-hidden="true"></div>
+    <div class="vp-deco-dots" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Cabeçalho -->
+    <div class="vp-header">
+      <div class="vp-pill vp-anim vp-anim-up" style="transition-delay:0s;">Por que vale a pena</div>
+      <h2 class="vp-title vp-anim vp-anim-up" style="transition-delay:0.15s;">A diferença que o Nico <span
+          class="vp-accent">faz de verdade</span></h2>
+      <p class="vp-subtitle vp-anim vp-anim-up" style="transition-delay:0.3s;">Veja o antes e o depois de ter o Nico
+        cuidando dos seus hóspedes.</p>
+    </div>
+
+    <!-- Grid comparação -->
+    <div class="vp-compare-grid">
+
+      <!-- Antes -->
+      <div class="vp-col-before vp-anim vp-anim-left" style="transition-delay:0.35s;transition-duration:0.6s;">
+        <div class="vp-col-header">
+          <div class="vp-col-label">Antes</div>
+          <div class="vp-col-title-row">
+            <span class="vp-col-emoji">😓</span>
+            <span class="vp-col-title">Sem o Nico</span>
+          </div>
         </div>
+        <div class="vp-col-divider"></div>
+        <ul class="vp-col-items">
+          <li>
+            <div class="vp-item-icon">✕</div><span class="vp-item-text">Você responde mensagens às 23h</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✕</div><span class="vp-item-text">Hóspede perdido sem saber o que fazer</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✕</div><span class="vp-item-text">Avaliações medianas por falta de suporte</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✕</div><span class="vp-item-text">Impossível escalar com vários imóveis</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✕</div><span class="vp-item-text">Experiência igual à de qualquer anfitrião</span>
+          </li>
+        </ul>
       </div>
-      <div class="vp-col-divider"></div>
-      <ul class="vp-col-items">
-        <li><div class="vp-item-icon">✕</div><span class="vp-item-text">Você responde mensagens às 23h</span></li>
-        <li><div class="vp-item-icon">✕</div><span class="vp-item-text">Hóspede perdido sem saber o que fazer</span></li>
-        <li><div class="vp-item-icon">✕</div><span class="vp-item-text">Avaliações medianas por falta de suporte</span></li>
-        <li><div class="vp-item-icon">✕</div><span class="vp-item-text">Impossível escalar com vários imóveis</span></li>
-        <li><div class="vp-item-icon">✕</div><span class="vp-item-text">Experiência igual à de qualquer anfitrião</span></li>
-      </ul>
-    </div>
 
-    <!-- VS -->
-    <div class="vp-col-vs vp-anim vp-anim-scale" style="transition-delay:0.5s;transition-duration:0.5s;">
-      <div class="vp-vs-line"></div>
-      <div class="vp-vs-circle">VS</div>
-      <div class="vp-vs-line"></div>
-    </div>
+      <!-- VS -->
+      <div class="vp-col-vs vp-anim vp-anim-scale" style="transition-delay:0.5s;transition-duration:0.5s;">
+        <div class="vp-vs-line"></div>
+        <div class="vp-vs-circle">VS</div>
+        <div class="vp-vs-line"></div>
+      </div>
 
-    <!-- Depois -->
-    <div class="vp-col-after vp-anim vp-anim-right" style="transition-delay:0.35s;transition-duration:0.6s;">
-      <div class="vp-col-header">
-        <div class="vp-col-label">Depois</div>
-        <div class="vp-col-title-row">
-          <span class="vp-col-emoji">🦥</span>
-          <span class="vp-col-title">Com o Nico</span>
+      <!-- Depois -->
+      <div class="vp-col-after vp-anim vp-anim-right" style="transition-delay:0.35s;transition-duration:0.6s;">
+        <div class="vp-col-header">
+          <div class="vp-col-label">Depois</div>
+          <div class="vp-col-title-row">
+            <span class="vp-col-emoji">🦥</span>
+            <span class="vp-col-title">Com o Nico</span>
+          </div>
         </div>
+        <div class="vp-col-divider"></div>
+        <ul class="vp-col-items">
+          <li>
+            <div class="vp-item-icon">✓</div><span class="vp-item-text">Nico atende 24h — você dorme tranquilo</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✓</div><span class="vp-item-text">Roteiros e dicas entregues na hora</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✓</div><span class="vp-item-text">Mais avaliações 5 estrelas garantidas</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✓</div><span class="vp-item-text">Escala sem esforço em qualquer imóvel</span>
+          </li>
+          <li>
+            <div class="vp-item-icon">✓</div><span class="vp-item-text">Anúncio se destaca com diferencial real</span>
+          </li>
+        </ul>
       </div>
-      <div class="vp-col-divider"></div>
-      <ul class="vp-col-items">
-        <li><div class="vp-item-icon">✓</div><span class="vp-item-text">Nico atende 24h — você dorme tranquilo</span></li>
-        <li><div class="vp-item-icon">✓</div><span class="vp-item-text">Roteiros e dicas entregues na hora</span></li>
-        <li><div class="vp-item-icon">✓</div><span class="vp-item-text">Mais avaliações 5 estrelas garantidas</span></li>
-        <li><div class="vp-item-icon">✓</div><span class="vp-item-text">Escala sem esforço em qualquer imóvel</span></li>
-        <li><div class="vp-item-icon">✓</div><span class="vp-item-text">Anúncio se destaca com diferencial real</span></li>
-      </ul>
+
     </div>
 
-  </div>
+    <!-- Stats -->
+    <div class="vp-stats">
+      <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.6s;">
+        <div class="vp-stat-number">24h</div>
+        <div class="vp-stat-label">Nico disponível sem parar</div>
+      </div>
+      <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.7s;">
+        <div class="vp-stat-number">0</div>
+        <div class="vp-stat-label">Apps para instalar</div>
+      </div>
+      <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.8s;">
+        <div class="vp-stat-number">5★</div>
+        <div class="vp-stat-label">Avaliações que seu hóspede vai deixar</div>
+      </div>
+      <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.9s;">
+        <div class="vp-stat-number">100%</div>
+        <div class="vp-stat-label">No WhatsApp, sem fricção</div>
+      </div>
+    </div>
 
-  <!-- Stats -->
-  <div class="vp-stats">
-    <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.6s;">
-      <div class="vp-stat-number">24h</div>
-      <div class="vp-stat-label">Nico disponível sem parar</div>
-    </div>
-    <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.7s;">
-      <div class="vp-stat-number">0</div>
-      <div class="vp-stat-label">Apps para instalar</div>
-    </div>
-    <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.8s;">
-      <div class="vp-stat-number">5★</div>
-      <div class="vp-stat-label">Avaliações que seu hóspede vai deixar</div>
-    </div>
-    <div class="vp-stat vp-anim vp-anim-up" style="transition-delay:0.9s;">
-      <div class="vp-stat-number">100%</div>
-      <div class="vp-stat-label">No WhatsApp, sem fricção</div>
-    </div>
-  </div>
+  </section>
 
-</section>
-
-<script>
-(function () {
-  var animEls = Array.from(document.querySelectorAll('.vp-section .vp-anim'));
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('vp-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.2 });
-    animEls.forEach(function (el) { observer.observe(el); });
-  } else {
-    animEls.forEach(function (el) { el.classList.add('vp-visible'); });
-  }
-})();
-</script>
+  <script>
+    (function () {
+      var animEls = Array.from(document.querySelectorAll('.vp-section .vp-anim'));
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('vp-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        animEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        animEls.forEach(function (el) { el.classList.add('vp-visible'); });
+      }
+    })();
+  </script>
 
 </body>
+
 </html>
